@@ -1,90 +1,181 @@
 {
-  "updated": "2026-11-27T16:44:49Z",
+  "updated": "2026-11-28T15:37:32Z",
   "automatic": true,
   "articles": [
     {
-      "title": "La marea fucsia pronta a invadere Roma, sabato il corteo di Non una di meno: \"Rivendichiamo il futuro\"",
+      "title": "È morta a Roma Elisabetta Longo, storica dirigente della Regione Lazio",
+      "url": "https://www.romatoday.it/politica/elisabetta-longo-morta.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T14:16:04Z",
+      "category": "general"
+    },
+    {
+      "title": "Furia in una sala scommesse, 30enne manda in frantumi sette monitor e due tastiere",
+      "url": "https://www.romatoday.it/cronaca/sala-giochi-distrutta-tor-san-lorenzo.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T13:43:52Z",
+      "category": "general"
+    },
+    {
+      "title": "Otto cuccioli abbandonati vicino ai rifiuti a Rocca di Papa: salvati dai Guardiaparco",
+      "url": "https://www.romatoday.it/animali/cuccioli-abbandonati-castelli.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T12:26:58Z",
+      "category": "general"
+    },
+    {
+      "title": "Picchiato, minacciato di morte e costretto a spogliarsi in un bar sulla Casilina",
+      "url": "https://www.romatoday.it/zone/centocelle/centocelle/spogliato-bar-via-casilina.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T12:00:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Bambino Gesù, Tiziano Onesti confermato presidente per un altro triennio",
+      "url": "https://www.romatoday.it/attualita/onesti-confermato-presidente-bambino-gesu.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T11:26:00Z",
+      "category": "general"
+    },
+    {
+      "title": "\"Loré, hai visto? C'è Achille Lauro!\". Sorpresa per i piccoli dell'ospedale Bambino Gesù",
+      "url": "https://www.romatoday.it/attualita/achille-lauro-bambino-gesu-piccoli-pazienti.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T11:13:00Z",
+      "category": "general"
+    },
+    {
+      "title": "La prima volta in Italia con la carne marango: apre a Roma il nuovo smash burger",
+      "url": "https://www.romatoday.it/zone/montesacro/talenti/dunk-smash-burger-talenti.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T10:31:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Auto a tutta velocità vicino alla scuola e al parco. Fischietti e protesta a Mezzocammino dopo gli incidenti",
+      "url": "https://www.romatoday.it/zone/eur/vitinia-mezzocammino/viale-guglielmi-flashmob.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T09:57:29Z",
+      "category": "alerts"
+    },
+    {
+      "title": "Polizia locale nel Lazio, nasce Archimede: ecco come funzionerà l'anagrafica unica regionale",
+      "url": "https://www.romatoday.it/attualita/archimede-anagrafica-unica-polizia-locale-lazio.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T09:19:00Z",
+      "category": "general"
+    },
+    {
+      "title": "La Giustiniana, prima di Natale al via i lavori sulla fognatura di via Labranca",
+      "url": "https://www.romatoday.it/zone/romanord/cassia/la-giustiniana-lavori-fognatura-via-labranca.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T09:16:00Z",
+      "category": "events"
+    },
+    {
+      "title": "Caso Orlandi, la procura di Roma smentisce: Martufi non è il telefonista anonimo",
+      "url": "https://www.romatoday.it/cronaca/caso-orlandi-procura-smentisce-martufi-telefonista.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T09:11:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Lavoratori del Cnr occupano la sede centrale: \"Governo stanzi le risorse\"",
+      "url": "https://www.romatoday.it/attualita/lavoratori-cnr-occupazione-sede-centrale.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T09:10:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Fiamme nella notte: a fuoco un prefabbricato in un cantiere edile a La Storta",
+      "url": "https://www.romatoday.it/cronaca/incendio-la-storta.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T08:49:46Z",
+      "category": "general"
+    },
+    {
+      "title": "Addobbi, giochi e fuochi illegali: 134mila prodotti sequestrati tra Roma sud-est, Guidonia e Ciampino",
+      "url": "https://www.romatoday.it/cronaca/addobbi-giochi-e-fuochi-illegali-134mila-prodotti.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T08:13:21Z",
+      "category": "transport"
+    },
+    {
+      "title": "Quarticciolo, rifiuta la droga in strada e viene picchiato per una catenina da due pusher in monopattino",
+      "url": "https://www.romatoday.it/zone/centocelle/quarticciolo/rapina-monopattino-quarticciolo.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T07:53:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Vocali finti, minacce e un ex pugile. \"Così ti difendiamo da una cosca siciliana\" e gli chiedono 88.800 euro",
+      "url": "https://www.romatoday.it/cronaca/estorsione-cavalli-ponzano-romano-finta-mafia.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T06:53:39Z",
+      "category": "general"
+    },
+    {
+      "title": "Inseguito dopo il furto del telefono, prova a investire il figlio della vittima. Un anno dopo finisce ai domiciliari",
+      "url": "https://www.romatoday.it/zone/nomentano/bologna/cileno-62enne-arresti-domiciliari-rapina-furto-bar.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T06:35:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Malagrotta, la regione Lazio approva il piano di rigenerazione con energia rinnovabile e Cer",
+      "url": "https://www.romatoday.it/politica/malagrotta-rigenerazione-energia-rinnovabile-lazio.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T06:15:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Aeroporto di Fiumicino, inaugurata una nuova area interattiva per l’esplorazione aerospaziale",
+      "url": "https://www.romatoday.it/attualita/aeroporto-fiumicino-nuova-area-esplorazione-spaziale.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T05:55:00Z",
+      "category": "transport"
+    },
+    {
+      "title": "Via Veneto, i dissuasori e gli automobilisti indisciplinati: \"Così i marciapiedi della Dolce Vita sono diventati una pista da bowling\"",
+      "url": "https://www.romatoday.it/zone/centro/via-veneto-pista-da-bowling.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T05:28:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Roma Chocolate, a piazza Risorgimento il viaggio del cacao artigianale da tutta Italia",
+      "url": "https://www.romatoday.it/attualita/roma-chocolate-ottaviano-mercatino-natale-weekend-sanpietro.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T05:20:00Z",
+      "category": "general"
+    },
+    {
+      "title": "\"Nel centro storico di Roma lavoratori con salari che feriscono la dignità\": le parole di papa Leone XIV",
+      "url": "https://www.romatoday.it/politica/papa-leone-xiv-centro-storico-roma-cosa-ha-detto.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T05:15:00Z",
+      "category": "general"
+    },
+    {
+      "title": "La truffa dei cellulari venduti sottocosto a Roma. Auto, case e orologi di lusso pagati con l'IVA evasa",
+      "url": "https://www.romatoday.it/cronaca/truffa-telefoni-sottocosto-roma.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T05:09:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Scomparsa da secoli era lunga quasi tre chilometri: a Roma l'antica \"Strada Felice\" rivede la luce",
+      "url": "https://www.romatoday.it/zone/centro/centro/antica-strada-felice.html",
+      "source": "RomaToday",
+      "published": "2026-11-28T05:07:00Z",
+      "category": "general"
+    },
+    {
+      "title": "La marea fucsia pronta a invadere Roma, oggi il corteo di Non una di meno: \"Rivendichiamo il futuro\"",
       "url": "https://www.romatoday.it/politica/corteo-contro-violenza-donne-percorso-roma.html",
       "source": "RomaToday",
-      "published": "2026-11-27T16:32:00Z",
+      "published": "2026-11-28T04:59:00Z",
       "category": "general"
-    },
-    {
-      "title": "Orfini per il Gualtieri-bis: \"A Roma abbiamo dimostrato che le cose si possono fare e questo i romani l'hanno capito\"",
-      "url": "https://www.romatoday.it/politica/elezioni/roma-2027-comunali/orfini-gualtieri-evento-elezioni-roma-2027.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T16:20:00Z",
-      "category": "events"
-    },
-    {
-      "title": "Tampon box con assorbenti gratuiti nelle scuole e negli uffici nel municipio VIII: via al progetto",
-      "url": "https://www.romatoday.it/politica/tampon-box-assorbenti-scuole-municipio-viii.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T16:00:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Risorse per Roma raddoppia gli sforzi, i dipendenti e le sedi: inaugurati gli uffici al Torrino",
-      "url": "https://www.romatoday.it/politica/inaugurazione-nuova-sede-risorse-per-roma.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:29:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Luxury Frames, anteprima del docufilm al The Space Cinema Moderno",
-      "url": "https://www.romatoday.it/eventi/luxury-frames-anteprima-docufilm-10-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:19:06Z",
-      "category": "general"
-    },
-    {
-      "title": "Castelverde calcio, capitan Basile: “Ora abbiamo capito la difficoltà del campionato”",
-      "url": "https://www.romatoday.it/sport/calcio/castelverde-calcio-basile-capito-difficolta-campionato.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:18:24Z",
-      "category": "general"
-    },
-    {
-      "title": "Real Tor Bella Monaca calcio, Fumaselli: “Fa piacere essere in testa, ma bisogna continuare così”",
-      "url": "https://www.romatoday.it/sport/calcio/real-tor-bella-monaca-calcio-fumaselli--piacere-essere-in-testa.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:17:11Z",
-      "category": "general"
-    },
-    {
-      "title": "Domenica Vintage \"edizione Natale\" al Monk",
-      "url": "https://www.romatoday.it/eventi/natale-vintage-monk-13-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:16:01Z",
-      "category": "events"
-    },
-    {
-      "title": "“Dentro me”, l'ambum di La Crus compie 30 anni: tour celebrativo a Roma",
-      "url": "https://www.romatoday.it/eventi/la-crus-dentro-me-30-anni-tour-14-aprile-2027.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:13:55Z",
-      "category": "general"
-    },
-    {
-      "title": "Minacce di morte contro Alemanno, Arlechino e Vannacci: lettera anonima su un'auto a Roma",
-      "url": "https://www.romatoday.it/cronaca/lettera-minacce-gianni-alemanno-massimo-arlechino-e-roberto-vannacci.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:11:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Jovanotti riceve la lupa capitolina in Campidoglio: \"Sento il desiderio di tornare a vivere a Roma\"",
-      "url": "https://www.romatoday.it/attualita/jovanotti-consegna-lupa-capitolina-campidoglio-video.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T15:09:00Z",
-      "category": "general"
-    },
-    {
-      "title": "\"Lee Gil Rae - The Road to Eternity from Millennium Pine Tree\", la mostra al Museo Carlo Bilotti",
-      "url": "https://www.romatoday.it/eventi/lee-gil-rae-museo-carlo-bilotti-28-novembre-28-febbraio-2027.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T14:45:36Z",
-      "category": "events"
     },
     {
       "title": "A Guide To The Best Events In December 2026 In Rome",
@@ -92,97 +183,6 @@
       "source": "Romeing",
       "published": "2026-11-27T14:36:45Z",
       "category": "events"
-    },
-    {
-      "title": "La ciclabile della Pineta Sacchetti si sposta. Il traffico davanti al Gemelli sparirà?",
-      "url": "https://www.romatoday.it/zone/montemario/ciclabile-pineta-sacchetti-modifica-traffico-gemelli.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T14:31:00Z",
-      "category": "transport"
-    },
-    {
-      "title": "Movida violenta su viale Ippocrate: 24enne rompe naso e costola a due vigili, poi tenta la fuga dagli uffici",
-      "url": "https://www.romatoday.it/cronaca/vigili-picchiati-viale-ippocrate.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T14:30:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Fraintende il sostegno del centro di accoglienza e diventa uno stalker: 52enne in manette a Monteverde",
-      "url": "https://www.romatoday.it/cronaca/stalking-a-monteverde-ossessionato-dall-operatrice-sociale-che-lo-aiutava.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T14:29:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Storni a Prati Fiscali e viale Jonio, i dissuasori non bastano: la proposta dell’etologo per spostarli nei parchi",
-      "url": "https://www.romatoday.it/attualita/dissuasori-storni-guano-proposta-lunerti.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T14:25:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Raccolta differenziata, il Lazio corre ma Roma resta la \"pecora nera\": Frosinone doppia la Capitale",
-      "url": "https://www.romatoday.it/politica/raccolta-differenziata-il-lazio-corre-ma-roma-resta-la-pecora-nera-frosinone-doppia-la-capitale.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T14:25:00Z",
-      "category": "general"
-    },
-    {
-      "title": "\"Laura 30th e tutto il resto Live\", il tour di Nek nel 2027 a Roma",
-      "url": "https://www.romatoday.it/eventi/laura-30th-nek-concerto-14-ottobre-2027.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T14:24:31Z",
-      "category": "general"
-    },
-    {
-      "title": "Le strade chiuse a Roma sabato 28 e domenica 29 novembre",
-      "url": "https://www.romatoday.it/attualita/strade-chiuse-roma-sabato-28-domenica-29-novembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T13:56:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Antonini lascia la Lega e aderisce a Fratelli d'Italia",
-      "url": "https://www.romatoday.it/politica/antonini-lega-fratelli-italia-roma.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T13:51:03Z",
-      "category": "general"
-    },
-    {
-      "title": "L'Università Europea di Roma inaugura l'anno accademico con Zuppi: \"Coltivare l'intelligenza spirituale\"",
-      "url": "https://www.romatoday.it/formazione/universita/universita-europea-roma-anno-accademico-intelligenza-artificiale.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T13:49:11Z",
-      "category": "general"
-    },
-    {
-      "title": "Ladri acrobati a Cinquina: sorpresi da una vicina mentre si calano dal balcone",
-      "url": "https://www.romatoday.it/cronaca/ladri-acrobati-cinquina-furti-appartamento.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T13:46:00Z",
-      "category": "general"
-    },
-    {
-      "title": "È di Marco Pellegrino il corpo trovato all'ex Città del Rugby. Era scomparso da casa il 28 ottobre",
-      "url": "https://www.romatoday.it/cronaca/marco-pellegrino-morto-citta-rugby-spinaceto.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T13:41:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Al Grassi di Ostia impiantato un pacemaker senza fili grande quanto una pillola su un paziente di 91 anni",
-      "url": "https://www.romatoday.it/attualita/ospedale-grassi-ostia-pacemaker-senza-fili.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T13:41:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Luiss apre l'anno accademico 2026-2027: al centro l'IA e il pensiero critico",
-      "url": "https://www.romatoday.it/formazione/universita/luiss-inaugura-anno-accademico-2026-2027-intelligenza-artificiale.html",
-      "source": "RomaToday",
-      "published": "2026-11-27T13:11:00Z",
-      "category": "general"
     },
     {
       "title": "Unconventional Market in Rome: Independent Brands, Creativity and Music at MAXXI",
@@ -230,7 +230,7 @@
   "sources": {
     "RomaToday": 25,
     "Wanted in Rome": "unavailable",
-    "Romeing": 9,
+    "Romeing": 8,
     "ATAC": 0
   }
 }
