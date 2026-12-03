@@ -1,118 +1,188 @@
 {
-  "updated": "2026-12-02T02:47:22Z",
+  "updated": "2026-12-03T07:35:40Z",
   "automatic": true,
   "articles": [
     {
-      "title": "Rudy Guede nudo vicino a Termini e aggredisce tre poliziotti: scatta il foglio di via da Roma per quattro anni",
-      "url": "https://www.romatoday.it/cronaca/rudy-guede-foglio-di-via-roma.html",
+      "title": "L’innovazione digitale al servizio della salute e dell’ambiente",
+      "url": "https://www.romatoday.it/speciale/app-referti-immagini-medico.html",
       "source": "RomaToday",
-      "published": "2026-12-01T18:58:28Z",
+      "published": "2026-12-03T08:30:00Z",
       "category": "general"
     },
     {
-      "title": "Incendio nell'appartamento di un residence a Lavinio: morto un uomo, ipotesi fuga di gas da una bombola",
-      "url": "https://www.romatoday.it/cronaca/incendio-lavinio-morto-oggi-1-dicembre-2026.html",
+      "title": "Ladispoli, divampa un incendio in un appartamento: residenti in strada",
+      "url": "https://www.romatoday.it/cronaca/incendio-ladispoli-via-torre-perla.html",
       "source": "RomaToday",
-      "published": "2026-12-01T18:16:58Z",
+      "published": "2026-12-03T07:16:07Z",
       "category": "alerts"
     },
     {
-      "title": "700 metri di garage trasformati in discoteca abusiva con 150 persone a ballare: scattano i sigilli a Roma",
-      "url": "https://www.romatoday.it/cronaca/discoteca-abusiva-garage-torre-angela.html",
+      "title": "Uccisi da un attacco con i droni in Kuwait: rientrate in Italia le salme di Emanuele Lo Russo e Antonio Saccoccio",
+      "url": "https://www.romatoday.it/cronaca/salma-emanuele-lo-russo-roma.html",
       "source": "RomaToday",
-      "published": "2026-12-01T17:10:00Z",
+      "published": "2026-12-03T06:22:30Z",
+      "category": "general"
+    },
+    {
+      "title": "Furti ai terminal 1 e 2 dell'aeroporto di Fiumicino, foglio di via per 16 borseggiatori",
+      "url": "https://www.romatoday.it/cronaca/foglio-via-16-borseggiatori-aeroporto-fiumicino.html",
+      "source": "RomaToday",
+      "published": "2026-12-03T05:57:01Z",
       "category": "transport"
     },
     {
-      "title": "Natale a Roma, oltre 25 spettacoli gratuiti. Onorato: \"Musica e comicità in tutti i municipi\"",
-      "url": "https://www.romatoday.it/eventi/cultura/natale-spettacoli-gratuiti-roma-onorato-4-27-dicembre-2026.html",
+      "title": "Aggressione all'Ipm Casal del Marmo, agente colpito con calci al volto da un detenuto appena trasferito",
+      "url": "https://www.romatoday.it/cronaca/detenuto-rompe-naso-agente-carcere-minorile.html",
       "source": "RomaToday",
-      "published": "2026-12-01T16:55:00Z",
-      "category": "events"
-    },
-    {
-      "title": "A Testaccio il gruppo elettrogeno non fa dormire i residenti: il Municipio minaccia di chiamare vigili e Arpa",
-      "url": "https://www.romatoday.it/zone/centro/testaccio/gruppo-elettrogeno-rumori-notturni-marin.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T16:46:00Z",
+      "published": "2026-12-03T05:38:02Z",
       "category": "general"
     },
     {
-      "title": "Nave passeggeri in fiamme: salvati i passeggeri, ma è una esercitazione",
-      "url": "https://www.romatoday.it/attualita/incendio-nave-civitavecchia-esercitazione.html",
+      "title": "Una rara cicogna nera vola sul cielo dell’Idroscalo di Ostia: “Conferma valore dell’oasi naturalistica”",
+      "url": "https://www.romatoday.it/animali/avvistamento-lipu-cicogna-nera.html",
       "source": "RomaToday",
-      "published": "2026-12-01T16:34:00Z",
+      "published": "2026-12-03T05:33:00Z",
       "category": "general"
     },
     {
-      "title": "Esplosione a Serpentara: petardo nel distributore automatico per rubare le sigarette",
-      "url": "https://www.romatoday.it/cronaca/esplosione-serpentara-petardo-distributore-sigarette-via-pacchiarotti.html",
+      "title": "Attese infinite e corse fantasma sulla linea 60. Il consiglio municipale chiede un monitoraggio ed eventuali sanzioni ad Atac",
+      "url": "https://www.romatoday.it/zone/montesacro/frequenza-bus-60.html",
       "source": "RomaToday",
-      "published": "2026-12-01T16:24:00Z",
-      "category": "general"
-    },
-    {
-      "title": "La commissione antimafia al Quarticciolo. Caliste (V municipio): \"Meglio tardi che mai\"",
-      "url": "https://www.romatoday.it/cronaca/quarticciolo-antimafia-bomba-carta-via-cerignola.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T16:22:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Piazza Indipendenza diventa un rifugio climatico: ecco il progetto del Campidoglio",
-      "url": "https://www.romatoday.it/politica/piazza-indipedenza-progetto-rifugio-climatico.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T15:42:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Vertenza AS Roma, i sindacati all'attacco: \"Integrativo fermo, a rischio il Premio di Risultato\"",
-      "url": "https://www.romatoday.it/economia/as-roma-contratto-integrativo.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T15:23:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Il Coca-Cola Christmas Truck arriva a Roma",
-      "url": "https://www.romatoday.it/eventi/coca-cola-christmas-truck-roma-19-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T15:22:15Z",
-      "category": "events"
-    },
-    {
-      "title": "Giuseppe Paduano è il nuovo comandante dei vigili del fuoco di Roma",
-      "url": "https://www.romatoday.it/attualita/giuseppe-paduano-comandante-vigili-fuoco-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T15:22:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Via Nola chiusa al traffico dal 4 al 9 dicembre per i lavori Acea",
-      "url": "https://www.romatoday.it/cronaca/via-nola-chiusa-4-9-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T15:02:00Z",
+      "published": "2026-12-03T05:12:00Z",
       "category": "transport"
     },
     {
-      "title": "Acilia, incendio in un box auto: fiamme al piano interrato",
-      "url": "https://www.romatoday.it/cronaca/acilia-incendio-box-auto-via-lilloni.html",
+      "title": "Femminicidio Federica Torzullo ad Anguillara, in aula i familiari: \"Aveva deciso di separarsi\"",
+      "url": "https://www.romatoday.it/cronaca/femminicidio-federica-torzullo-familiari.html",
       "source": "RomaToday",
-      "published": "2026-12-01T14:41:35Z",
+      "published": "2026-12-03T05:10:55Z",
+      "category": "general"
+    },
+    {
+      "title": "Le migliori scuole di Roma nel 2026: dai classici agli istituti tecnici, la classifica (con diverse sorprese)",
+      "url": "https://www.romatoday.it/dossier/sociale/classifica-scuole-superiori-roma-2026-eduscopio.html",
+      "source": "RomaToday",
+      "published": "2026-12-03T05:03:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Il bambino inghiottito nel nulla, il mistero del lago. Storie delle persone scomparse a Roma (e mai più ritrovate)",
+      "url": "https://www.romatoday.it/dossier/sociale/persone-scomparse-a-roma-chi-sono.html",
+      "source": "RomaToday",
+      "published": "2026-12-03T04:21:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Il Lanuvio Lion United, la squadra nata in oratorio e dedicata a Papa Leone",
+      "url": "https://www.romatoday.it/sport/altro/lanuvio-lion-united-squadra-oratorio-papa-leone.html",
+      "source": "RomaToday",
+      "published": "2026-12-03T03:45:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Nel Lazio nascerà un polo mondiale per la longevità, ma la location è ancora top secret",
+      "url": "https://www.romatoday.it/politica/polo-longevita-lazio-quando-cosa-fara.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T22:18:00Z",
+      "category": "general"
+    },
+    {
+      "title": "I campioni degli sport invernali arrivano a Roma: lo show sul ghiaccio a Colle Oppio",
+      "url": "https://www.romatoday.it/sport/altro/campioni-sport-invernali-colle-oppio-15-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T22:05:00Z",
+      "category": "events"
+    },
+    {
+      "title": "Sanità privata, i tre lavoratori incatenati sotto il ministero iniziano lo sciopero della fame",
+      "url": "https://www.romatoday.it/economia/incatenati-sanita-sciopero-fame.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T22:03:00Z",
+      "category": "transport"
+    },
+    {
+      "title": "Lotito conferma Fabiani: sarà il ds della Lazio fino al 2032",
+      "url": "https://www.romatoday.it/sport/calcio/lazio-lotito-fabiani-rinnova-ds-fino-2032.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T21:48:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Tor di Quinto, studenti in sedia a rotelle per un giorno pronti a segnalare le barriere architettoniche",
+      "url": "https://www.romatoday.it/attualita/tor-di-quinto-sedie-a-rotelle-barriere-scuola-nitti-video.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T21:47:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Le famiglie più ricche di Ostia. Quanto valgono e a chi appartengono le società del litorale",
+      "url": "https://www.romatoday.it/dossier/economia/ricchi-ostia.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T21:45:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Chiedono una sigaretta e poi provano a rapinarlo: 14enne picchiato dal branco alla stazione Laurentina",
+      "url": "https://www.romatoday.it/cronaca/ragazzo-picchiato-branco-stazione-lauretina.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T18:48:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Trasferte vietate ai tifosi della Roma fino a marzo: la decisione dopo gli scontri sull'A1",
+      "url": "https://www.romatoday.it/cronaca/trasferte-vietate-tifosi-roma-fino-marzo-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T18:01:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Patané e Baglio presentano in Campidoglio il Piano Natale 2026. Mezzi gratis per la partita di Champions",
+      "url": "https://www.romatoday.it/attualita/patane-baglio-piano-natale-2026-trasporti-mobilita.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T17:36:00Z",
+      "category": "events"
+    },
+    {
+      "title": "Cosa succederà davvero a via del Mandrione, tra fogne, 7 milioni e strade a 10 km/h",
+      "url": "https://www.romatoday.it/politica/mandrione-corridoio-verde-come-diventa.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T17:30:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Ragazza trovata morta sulla Tiberina: i risultati dell'autopsia",
+      "url": "https://www.romatoday.it/cronaca/autopsia-ragazza-trovata-morta-tibertina-prima-porta.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T17:29:16Z",
+      "category": "general"
+    },
+    {
+      "title": "Incendio all'Axa: fiamme in una villetta di due piani",
+      "url": "https://www.romatoday.it/cronaca/incendio-axa-via-ibico.html",
+      "source": "RomaToday",
+      "published": "2026-12-02T17:14:29Z",
       "category": "alerts"
     },
     {
-      "title": "Square Jam, a Dragona arrivano due giornate di sport e cultura urban",
-      "url": "https://www.romatoday.it/sport/altro/dragona-square-jam-villaggio-urban-5-6-dicembre-2026.html",
+      "title": "Muri di Villa Pamphili, progetto esecutivo pronto. Via ai lavori a gennaio partendo da via della Nocetta",
+      "url": "https://www.romatoday.it/zone/monteverde/lavori-pamphili-vitellia-nocetta.html",
       "source": "RomaToday",
-      "published": "2026-12-01T14:33:34Z",
+      "published": "2026-12-02T17:01:00Z",
       "category": "general"
     },
     {
-      "title": "Blocco del traffico a Roma, domenica 6 dicembre niente auto nella fascia verde",
-      "url": "https://www.romatoday.it/politica/blocco-traffico-roma-6-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T14:19:00Z",
-      "category": "transport"
+      "title": "Colle Oppio: The Park Next to the Colosseum Most Visitors Miss",
+      "url": "https://www.romeing.it/colle-oppio-the-park-next-to-the-colosseum-most-visitors-miss/",
+      "source": "Romeing",
+      "published": "2026-12-02T11:15:23Z",
+      "category": "events"
+    },
+    {
+      "title": "Where to Watch Stand-Up Comedy in Rome: The Best Comedy Clubs and Shows",
+      "url": "https://www.romeing.it/where-to-watch-stand-up-comedy-in-rome-the-best-comedy-clubs-and-shows/",
+      "source": "Romeing",
+      "published": "2026-12-02T09:38:04Z",
+      "category": "events"
     },
     {
       "title": "Christmas in Rome 2026: Things to Do, Trees & Lights",
@@ -120,55 +190,6 @@
       "source": "Romeing",
       "published": "2026-12-01T14:15:31Z",
       "category": "events"
-    },
-    {
-      "title": "“Interferenze – L’antimafia deve fare rumore”, a Roma il festival contro le mafie",
-      "url": "https://www.romatoday.it/attualita/festival-interferenze-antimafia-deve-fare-rumore-11-12-dicembre-2026-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T14:04:31Z",
-      "category": "events"
-    },
-    {
-      "title": "Dalla Sapienza il primo convertitore quantistico per collegare sensori e computer",
-      "url": "https://www.romatoday.it/formazione/universita/primo-convertitore-quantistico-sensori-computer-sapienza.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T14:02:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Stop all’invasione delle case vacanze a Roma: la mossa di Gualtieri per frenare l' “overturism”",
-      "url": "https://www.romatoday.it/politica/affitti-brevi-in-giunta-nuovo-regolamento.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T13:38:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Casal Bruciato e Bastogi come Real Sociedad e Athletic Bilbao: a Roma in campo con la bandiera della Palestina",
-      "url": "https://www.romatoday.it/sport/calcio/bastogi-casal-bruciato-campo-bandiera-palestina.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T13:36:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Hermoso, in scadenza, fa gola all'Inter: la Roma perde il suo difensore più gasperiniano?",
-      "url": "https://www.romatoday.it/sport/calciomercato/roma-hermoso-inter-trattativa-rinnovo.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T13:36:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Svolta sul Dente cariato a Termini: niente vendita o speculazione, sarà spazio abitativo pubblico",
-      "url": "https://www.romatoday.it/zone/centro/esquilino/dente-cariato-gualtieri-annuncia-destinazione-pubblica.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T13:28:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Si prendevano i parcheggi al Colle Oppio con birilli e barriere: blitz contro i posteggiatori abusivi",
-      "url": "https://www.romatoday.it/cronaca/barriere-birilli-parcheggiatori-abusivi-colle-oppio.html",
-      "source": "RomaToday",
-      "published": "2026-12-01T13:25:00Z",
-      "category": "transport"
     },
     {
       "title": "NYE Party in Rome 2026 at The Race Club Roma Speakeasy",
@@ -204,33 +225,12 @@
       "source": "Romeing",
       "published": "2026-11-27T08:27:51Z",
       "category": "events"
-    },
-    {
-      "title": "BLACK MARKET in Rome: The Big Vintage Shopping Event at PratiBus District",
-      "url": "https://www.romeing.it/black-market-in-rome-the-big-event-dedicated-to-vintage-shopping/",
-      "source": "Romeing",
-      "published": "2026-11-26T15:31:39Z",
-      "category": "transport"
-    },
-    {
-      "title": "Christmas Markets in Rome 2026",
-      "url": "https://www.romeing.it/christmas-markets-in-rome/",
-      "source": "Romeing",
-      "published": "2026-11-26T12:49:53Z",
-      "category": "events"
-    },
-    {
-      "title": "Christmas at the Auditorium Parco della Musica",
-      "url": "https://www.romeing.it/christmas-at-the-auditorium/",
-      "source": "Romeing",
-      "published": "2026-11-25T12:56:20Z",
-      "category": "events"
     }
   ],
   "sources": {
-    "RomaToday": 23,
+    "RomaToday": 24,
     "Wanted in Rome": "unavailable",
-    "Romeing": 9,
+    "Romeing": 10,
     "ATAC": 1
   }
 }
