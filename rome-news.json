@@ -1,174 +1,181 @@
 {
-  "updated": "2026-12-04T14:57:11Z",
+  "updated": "2026-12-05T15:42:32Z",
   "automatic": true,
   "articles": [
     {
-      "title": "È il weekend di \"Più libri più liberi\", alla Nuvola 474 stand e più di 600 incontri. Le polemiche a \"colpi di Costituzione\"",
-      "url": "https://www.romatoday.it/attualita/nuvola-inaugurazione-piu-libri-piu-liberi-video.html",
+      "title": "In attesa del regolamento cittadino, Gualtieri dice che andrebbe messo un tetto agli affitti brevi a Roma",
+      "url": "https://www.romatoday.it/politica/tetto-affitti-brevi-roma.html",
       "source": "RomaToday",
-      "published": "2026-12-04T14:44:00Z",
+      "published": "2026-12-05T15:15:00Z",
       "category": "general"
     },
     {
-      "title": "Roma batte Milano, è la capitale della musica in Italia e la terza in Europa per i mega concerti",
-      "url": "https://www.romatoday.it/politica/studio-mega-concerti-roma.html",
+      "title": "Sorpreso a urinare in strada all'Esquilino, poi aggredisce un agente con un'asse di legno",
+      "url": "https://www.romatoday.it/cronaca/urina-in-via-pepe-arrestato.html",
       "source": "RomaToday",
-      "published": "2026-12-04T14:43:00Z",
+      "published": "2026-12-05T15:10:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Bombe a Roma nel 2026: quante sono, le zone più colpite, i bersagli e cosa dicono le indagini",
+      "url": "https://www.romatoday.it/cronaca/bombe-a-roma-2026-mappa-dove.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T14:15:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Malore a Roma per il padre di Elon Musk, ricoverato d'urgenza al Policlinico Umberto I",
+      "url": "https://www.romatoday.it/cronaca/padre-elon-musk-ricoverato-come-sta.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T14:00:17Z",
+      "category": "general"
+    },
+    {
+      "title": "Addio puzza a Rocca Cencia, la svolta da 10 milioni di euro: cosa succede all'ex Tmb dal 2027",
+      "url": "https://www.romatoday.it/zone/torri/castelverde/rocca-cencia-partenza-impianto-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T13:59:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Festa di piazza Navona 2026 con 63 mercatini e decine di eventi. Da quest'anno c'è una grande novità",
+      "url": "https://www.romatoday.it/politica/festa-piazza-navona-2026-programma.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T12:56:26Z",
       "category": "events"
     },
     {
-      "title": "Roma, apre al pubblico la Cisterna delle Sette Sale: visita nell'antica idraulica di Traiano",
-      "url": "https://www.romatoday.it/attualita/cisterna-sette-sale-terme-traiano-apertura.html",
+      "title": "Tragedia a Porta Pia, si accascia in strada e muore. L'ipotesi malore per il freddo",
+      "url": "https://www.romatoday.it/cronaca/morto-senza-dimora-roma-4-dicembre-2026.html",
       "source": "RomaToday",
-      "published": "2026-12-04T14:42:00Z",
+      "published": "2026-12-05T11:35:30Z",
       "category": "general"
     },
     {
-      "title": "Chi sono, di cosa si occupano e quanto guadagnano i nuovi garanti regionali del Lazio",
-      "url": "https://www.romatoday.it/politica/garanti-regionali-lazio-quanto-guadagnano.html",
+      "title": "La raccolta firme per trasformare la Casa della comunità di Casalotti in un hub aperto h24",
+      "url": "https://www.romatoday.it/zone/aurelio/boccea/raccolta-firme-casa-della-comunita-casalotti-hub-h24.html",
       "source": "RomaToday",
-      "published": "2026-12-04T14:14:00Z",
+      "published": "2026-12-05T11:20:00Z",
       "category": "general"
     },
     {
-      "title": "Cella Monte, tra vigne e storia: il mercato immobiliare del borgo piemontese",
-      "url": "https://www.romatoday.it/casa/idealista-cella-monte-mercato-immobiliare.html",
+      "title": "Quattro Venti, ruba nelle auto in sosta all'alba e poi ne incendia due",
+      "url": "https://www.romatoday.it/cronaca/incendio-auto-quattro-venti-monteverde.html",
       "source": "RomaToday",
-      "published": "2026-12-04T14:04:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Villetta a schiera con giardino: una soluzione indipendente a prezzo contenuto",
-      "url": "https://www.romatoday.it/casa/idealista-villetta-a-schiera-con-giardino-prezzi-da-60000-euro.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T14:04:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Case prefabbricate: dove costruirle, come scegliere e quanto costano",
-      "url": "https://www.romatoday.it/casa/case-prefabbricate-dove-costruire-permessi-prezzi.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T14:04:00Z",
-      "category": "general"
-    },
-    {
-      "title": "“Una finestra vista lago”: le vere location della nuova fiction Rai",
-      "url": "https://www.romatoday.it/casa/case-orti-san-giulio-miasino-idealista.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T14:04:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Neve e gelo a Roma, scatta l'ordinanza. Regole per auto, marciapiedi e riscaldamenti",
-      "url": "https://www.romatoday.it/attualita/neve-roma-cosa-fare-2026-2027.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T14:00:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Case popolari di via Scozza, dopo i servizi di RomaToday arriva l'annuncio di Ater: \"Lavori nelle prossime settimane\"",
-      "url": "https://www.romatoday.it/zone/torri/tor-bella-monaca/ater-lavori-via-scozza-quando.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T13:46:00Z",
-      "category": "general"
-    },
-    {
-      "title": "\"Non l'ho mai visto senza sorriso\". Bracciano piange Alfredo Pettinari, morto in un incidente sulla Braccianese",
-      "url": "https://www.romatoday.it/cronaca/alfredo-pettinari-morto-via-braccianese.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T13:39:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Nuove regole per chi ha un cane a Roma: senza bottiglietta d'acqua si rischia una multa fino a 500 euro",
-      "url": "https://www.romatoday.it/attualita/pipi-cani-roma-bottiglietta.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T13:23:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Liceo Montessori devastato: porte divelte, bagni allagati e impianti danneggiati. \"Erano soprattutto ragazzi esterni\"",
-      "url": "https://www.romatoday.it/zone/parioli/salario/liceo-montessori-vandali-occupazione-via-livenza.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T12:41:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Ostiense diventa Ztl: la sperimentazione del municipio per ridurre traffico e movida selvaggia",
-      "url": "https://www.romatoday.it/politica/ztl-roma-ostiense-sperimentazione.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T12:19:00Z",
-      "category": "transport"
-    },
-    {
-      "title": "A Centocelle arriva il Penta Village, il villaggio dello sport inclusivo",
-      "url": "https://www.romatoday.it/zone/centocelle/centocelle/penta-village-centocelle-sport-inclusivo.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T12:07:08Z",
-      "category": "general"
-    },
-    {
-      "title": "Incendio a Tor Tre Teste: fiamme in appartamento in via Francesco Tovaglieri, palazzo evacuato",
-      "url": "https://www.romatoday.it/cronaca/incendio-via-francesco-tovaglieri-4-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T11:54:56Z",
+      "published": "2026-12-05T10:46:33Z",
       "category": "alerts"
     },
     {
-      "title": "Taxi, revocato lo sciopero del 15 dicembre: salta (soprattutto) la maxi manifestazione a Roma",
-      "url": "https://www.romatoday.it/attualita/revoca-sciopero-taxi-manifestazione-roma-15-dicembre.html",
+      "title": "Grandi eventi, Roma da record e Gualtieri punta al palazzetto da 20mila posti. A breve il bando per la costruzione",
+      "url": "https://www.romatoday.it/politica/palazzetto-20mila-posti-fiera-di-roma.html",
       "source": "RomaToday",
-      "published": "2026-12-04T11:50:13Z",
-      "category": "transport"
-    },
-    {
-      "title": "Montespaccato, riapre il giardino Vincenzo Paparelli: nuovi giochi, area fitness e telecamere anti-vandalismo",
-      "url": "https://www.romatoday.it/zone/aurelio/monte-spaccato/giardino-paparelli-nuovi-giochi-telecamere-anti-vandalismo.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T11:49:00Z",
-      "category": "general"
-    },
-    {
-      "title": "La Lazio e la Roma da Papa Leone (romanista) prima del derby",
-      "url": "https://www.romatoday.it/attualita/papa-leone-lazio-roma-udienza-derby-10-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T11:39:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Greenpeace lascia due pacchi regalo per Meloni tra Palazzo Chigi e Piazza Navona: \"Chi inquina deve pagare\"",
-      "url": "https://www.romatoday.it/attualita/pacchi-regalo-meloni-greenpeace-roma-4-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T11:35:42Z",
-      "category": "general"
-    },
-    {
-      "title": "Viale Odescalchi, collassa un tratto di fogna e si apre una voragine: strada chiusa",
-      "url": "https://www.romatoday.it/zone/garbatella/ardeatino/voragine-viale-odescalchi-strada-chiusa.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T11:26:07Z",
-      "category": "general"
-    },
-    {
-      "title": "La sanità digitale resta un miraggio: il Lazio tra le ultime regioni per l'uso del Fascicolo sanitario elettronico",
-      "url": "https://www.romatoday.it/politica/fascicolo-sanitario-elettronico-cosa-e-flop-lazio.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T11:07:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Cosa resta del negozio cinese distrutto da un incendio. E l'ipotesi dell'accendino dietro il rogo",
-      "url": "https://www.romatoday.it/cronaca/incendio-negozio-cinese-via-silvio-pellico-cosa-e-successo.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T11:01:00Z",
-      "category": "alerts"
-    },
-    {
-      "title": "Dicembre al Mercato Centrale Roma: un Natale tra gusto, creatività e convivialità",
-      "url": "https://www.romatoday.it/eventi/dicembre-mercato-centrale-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T10:30:00Z",
+      "published": "2026-12-05T10:45:28Z",
       "category": "events"
+    },
+    {
+      "title": "Domani blocco del traffico a Roma, ecco chi può e chi non può circolare domenica 6 dicembre",
+      "url": "https://www.romatoday.it/attualita/blocco-traffico-roma-domani-6-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T10:36:00Z",
+      "category": "transport"
+    },
+    {
+      "title": "Roma Capitale distribuisce cuccette gratis alle colonie feline: ecco il bando per ottenerle",
+      "url": "https://www.romatoday.it/politica/bando-distribuzione-cuccette-colonie-feline.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T10:31:15Z",
+      "category": "general"
+    },
+    {
+      "title": "Scritte antisemite a Roma: \"Ebrei morti\" e\"Giudeo muori\". Ventiquattr'ore prima insulti a Israele nel cuore del Ghetto",
+      "url": "https://www.romatoday.it/cronaca/scritte-antisemite-roma-oggi-5-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T10:01:07Z",
+      "category": "general"
+    },
+    {
+      "title": "Oltre 300 reperti e sculture sparite da 30 anni: ecco il tesoro recuperato tra Roma e Tivoli",
+      "url": "https://www.romatoday.it/cronaca/video-opere-sequestrate-roma-tivoli.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T09:47:09Z",
+      "category": "general"
+    },
+    {
+      "title": "Roma, guasto al serbatoio dell'acqua: un municipio resta a secco",
+      "url": "https://www.romatoday.it/cronaca/tuscolano-don-bosco-appio-claudio-senza-acqua-oggi-perche.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T09:14:42Z",
+      "category": "general"
+    },
+    {
+      "title": "Aggredì ex dipendente con un machete, condanna ridotta in appello",
+      "url": "https://www.romatoday.it/cronaca/condanna-aggressione-machete-ex-dipendente-roma.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T09:05:00Z",
+      "category": "general"
+    },
+    {
+      "title": "I tumori ossei nei bambini e negli adolescenti e cosa cambia nella ricerca",
+      "url": "https://www.romatoday.it/attualita/car-t-terapia-sarcomi-pediatrici-bambino-gesu.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T08:38:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Roma, fili scoperti, muffa e vetri rotti. Sequestrato cocktail bar della movida del centro",
+      "url": "https://www.romatoday.it/cronaca/chiuso-locale-via-cavour-roma.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T08:10:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Incendio in un supermercato, salvata una famiglia. Evacuati i residenti dei piani superiori",
+      "url": "https://www.romatoday.it/cronaca/incendio-ladispoli-supermercato-4-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T07:15:32Z",
+      "category": "alerts"
+    },
+    {
+      "title": "Casale Nei, arrivano un nuovo centro civico e un parco sportivo. Opere attese da anni",
+      "url": "https://www.romatoday.it/zone/montesacro/altre/casale-nei-centro-civico-parco-sport.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T07:05:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Dal veleno per topi al balcone di Corso Francia. La storia di un barbaggiani avvelenato (e salvato) a Roma",
+      "url": "https://www.romatoday.it/animali/barbagianni-avvelenato-trovato-balcone-lipu.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T06:53:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Incendio a Centocelle, distrutto il Mercato Arabo. I titolari: \"Ci rialzeremo\"",
+      "url": "https://www.romatoday.it/cronaca/incendio-mercato-arabo-via-degli-aceri-4-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T06:30:00Z",
+      "category": "alerts"
+    },
+    {
+      "title": "“La torta della nonna, le damine, che non si fanno quasi più”. La storica pasticceria Rugiati compie 70 anni",
+      "url": "https://www.romatoday.it/zone/sangiovanni/appio-latino/rugiati-pasticceria-70-anni-appio-latino.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T06:00:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Sbloccato il cantiere di via Ettore Rolli, dopo dieci anni ripartono i lavori per il parcheggio e il mercato rionale",
+      "url": "https://www.romatoday.it/zone/monteverde/monteverde/pup-308-lavori-ettore-rolli.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T05:49:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Ostia, l’assessore Calcerano passa in Campidoglio: in municipio X si va verso un ultimo rimpasto di giunta",
+      "url": "https://www.romatoday.it/zone/ostia/ostia/assessore-calcerano-passa-in-campidoglio-falconi-nuova-giunta.html",
+      "source": "RomaToday",
+      "published": "2026-12-05T05:47:00Z",
+      "category": "general"
     },
     {
       "title": "AURA at PM23: Valentino Garavani and Ewa Juszkiewicz Reimagine Beauty",
@@ -176,13 +183,6 @@
       "source": "Romeing",
       "published": "2026-12-04T10:18:05Z",
       "category": "events"
-    },
-    {
-      "title": "Come funziona il patentino per i cani a Roma introdotto dal nuovo regolamento per gli animali",
-      "url": "https://www.romatoday.it/politica/regolamento-tutela-benessere-animali.html",
-      "source": "RomaToday",
-      "published": "2026-12-04T10:16:00Z",
-      "category": "general"
     },
     {
       "title": "Colle Oppio: The Park Next to the Colosseum Most Visitors Miss",
@@ -218,19 +218,12 @@
       "source": "Romeing",
       "published": "2026-12-01T08:43:52Z",
       "category": "events"
-    },
-    {
-      "title": "IL 4 DICEMBRE SCIOPERO SULL'INTERA RETE - I DETTAGLI",
-      "url": "https://www.atac.roma.it/tempo-reale/il-4-dicembre-sciopero-sull'intera-rete---i-dettagli",
-      "source": "ATAC",
-      "published": "2026-11-29T17:48:07Z",
-      "category": "transport"
     }
   ],
   "sources": {
     "RomaToday": 25,
     "Wanted in Rome": "unavailable",
-    "Romeing": 9,
-    "ATAC": 1
+    "Romeing": 6,
+    "ATAC": 0
   }
 }
