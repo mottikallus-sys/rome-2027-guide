@@ -1,188 +1,223 @@
 {
-  "updated": "2026-12-06T15:44:17Z",
+  "updated": "2026-12-07T19:46:19Z",
   "automatic": true,
   "articles": [
     {
-      "title": "Montecitorio a porte aperte domenica 13 dicembre 2026",
-      "url": "https://www.romatoday.it/cultura/montecitorio-porte-aperte-domenica-13-dicembre-2026.html",
+      "title": "Emergenza freddo a Roma, crollano le temperature: attivati 50 posti per i più fragili (e il numero da chiamare)",
+      "url": "https://www.romatoday.it/politica/freddo-a-roma-50-posti-letto-senza-dimora.html",
       "source": "RomaToday",
-      "published": "2026-12-06T15:21:36Z",
-      "category": "general"
-    },
-    {
-      "title": "Ztl, il Consiglio di Stato boccia Gualtieri e la destra attacca: \"Schiaffo dei giudici contro politiche ideologiche\"",
-      "url": "https://www.romatoday.it/politica/sentenza-consiglio-di-stato-ztl-schiaffo-gualtieri.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T14:54:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Incidente a Colleferro, perde il controllo dell'auto e si ribalta: muore un ventenne. Feriti 4 giovanissimi",
-      "url": "https://www.romatoday.it/cronaca/incidente-stradale/morto-colleferro-via-casilina-5-6-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T14:35:50Z",
-      "category": "general"
-    },
-    {
-      "title": "Marine Le Pen e Matteo Salvini a Roma, tra un caffè in centro e la visita alle bancarelle di piazza Navona",
-      "url": "https://www.romatoday.it/politica/le-pen-salvini-incontro-piazza-navona.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T14:05:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Arrestato 3 giorni fa per roghi tossici, torna nello stesso casolare a bruciare rame e plastica: bloccato di nuovo",
-      "url": "https://www.romatoday.it/cronaca/roghi-tossici-bufalotta.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T14:00:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Lazio-Atalanta 2-2, la diretta: espulso Dele-Bashiru, Gattuso manda in campo Lazzari",
-      "url": "https://www.romatoday.it/sport/calcio/lazio-atalanta-diretta-6-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T13:11:49Z",
-      "category": "general"
-    },
-    {
-      "title": "Incontro di calcio Lazio-Atalanta presso lo stadio Olimpico - il programma della rete bus",
-      "url": "https://www.atac.roma.it/tempo-reale/in-occasione-dell'incontro-di-calcio-lazio-atalanta-che-si-terr%C3%A0-oggi-6-dicembre-alle-ore-15.00-presso-lo-stadio-olimpico--il-programma-della-rete-bus",
-      "source": "ATAC",
-      "published": "2026-12-06T12:15:13Z",
-      "category": "transport"
-    },
-    {
-      "title": "Natale Roma 2026, il 7 dicembre accensione dell'albero a Ponte Milvio",
-      "url": "https://www.romatoday.it/zone/romanord/ponte-milvio/accensione-albero-natale-ponte-milvio.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T11:59:00Z",
-      "category": "events"
-    },
-    {
-      "title": "Spaccio al Quarticciolo, 5 arresti in un giorno. Dosi nascoste nei contatori, nelle buche e nei tombini",
-      "url": "https://www.romatoday.it/cronaca/spaccio-al-quarticciolo-5-arresti-video-.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T11:52:39Z",
-      "category": "general"
-    },
-    {
-      "title": "Centro Giano, intitolato un giardino pubblico a Roberta Zahora",
-      "url": "https://www.romatoday.it/zone/ostia/acilia/giardino-roberta-zahora-casaletto-giano.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T10:43:50Z",
-      "category": "general"
-    },
-    {
-      "title": "Bando taxi Regione Lazio, pubblicata la graduatoria per i contributi a fondo perduto da 1,74 milioni di euro",
-      "url": "https://www.romatoday.it/politica/bando-taxi-regione-lazio.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T10:40:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Omicidio a Ladispoli, il figlio l'accoltella e lei chiama il 112 prima di morire: \"È stato lui\"",
-      "url": "https://www.romatoday.it/cronaca/omicidio-ladispoli-5-6-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T08:38:42Z",
-      "category": "general"
-    },
-    {
-      "title": "Dramma a Roma, morta bambina di un anno: aveva ingerito cocaina. Indagata baby sitter",
-      "url": "https://www.romatoday.it/cronaca/bambina-morta-cocaina-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T08:34:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Tragedia a Tor Sapienza, senza dimora trovata senza vita nel sottoscala di un condominio",
-      "url": "https://www.romatoday.it/cronaca/morta-via-ettore-franceschini-tor-sapienza-5-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T07:30:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Addio a Ice One, morto a 60 anni uno dei pionieri del rap romano e fondatore dei Colle der Fomento",
-      "url": "https://www.romatoday.it/cronaca/morto-ice-one-sebastiano-ruocco.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T06:23:58Z",
-      "category": "general"
-    },
-    {
-      "title": "Come e perché la Regione Lazio finanzia chiese e monasteri",
-      "url": "https://www.romatoday.it/dossier/potere/regione-lazio-soldi-tesori-vaticano.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T06:08:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Blocco del traffico oggi a Roma: orari, deroghe e chi può circolare. Tutte le informazioni",
-      "url": "https://www.romatoday.it/cronaca/blocco-traffico-oggi-6-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T05:20:00Z",
-      "category": "transport"
-    },
-    {
-      "title": "Il (grande) ritorno dello speed date a Roma. Noi ci siamo andati e vi raccontiamo chi abbiamo incontrato",
-      "url": "https://www.romatoday.it/dossier/sociale/speed-date-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T04:12:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Blitz antidroga da Parioli a Tor Bella Monaca: 25 arresti in tutta Roma",
-      "url": "https://www.romatoday.it/cronaca/25-arresti-droga-roma-quali-zone.html",
-      "source": "RomaToday",
-      "published": "2026-12-06T03:36:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Citofonate continue, minacce e aggressioni. Lei lo lascia e lui trasforma la sua vita in un incubo",
-      "url": "https://www.romatoday.it/cronaca/arresto-stalker-tivoli-dopo-6-anni.html",
-      "source": "RomaToday",
-      "published": "2026-12-05T21:35:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Concorda una prestazione sessuale in strada, ma è una trappola: spintona il cliente e lo rapina",
-      "url": "https://www.romatoday.it/cronaca/concorda-una-prestazione-sessuale-in-strada-ma-e-una-trappola-spintona-il-cliente-e-lo-rapina.html",
-      "source": "RomaToday",
-      "published": "2026-12-05T18:15:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Incendio a Roma, fiamme in un appartamento: morto un uomo",
-      "url": "https://www.romatoday.it/cronaca/morto-incendio-torrevecchia-oggi-5-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-05T18:03:19Z",
+      "published": "2026-12-07T19:10:00Z",
       "category": "alerts"
     },
     {
-      "title": "L'ecomostro di via Filippo Fiorentini diventerà la nuova sede del IV municipio",
-      "url": "https://www.romatoday.it/zone/tiburtino/casal-bruciato/torre-filippo-fiorentini-sede-iv-municipio.html",
+      "title": "Largo Jacovitti, sbloccato il cantiere dopo l’incendio: bonifica in corso, ruspe in arrivo il 14 dicembre",
+      "url": "https://www.romatoday.it/zone/eur/vitinia-mezzocammino/quando-finiscono-lavori-bonifica-largo-jacovitti.html",
       "source": "RomaToday",
-      "published": "2026-12-05T17:01:00Z",
+      "published": "2026-12-07T18:24:00Z",
+      "category": "alerts"
+    },
+    {
+      "title": "\"Sembrava il castello di Harry Potter, era una setta\". I racconti degli ex allievi del Vivarium Novum",
+      "url": "https://www.romatoday.it/dossier/potere/nomi-arresti-vivarium-novum-chi-sono-accuse.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T18:15:00Z",
       "category": "general"
     },
     {
-      "title": "Casal Bruciato, finito il restyling delle case popolari di via Satta",
-      "url": "https://www.romatoday.it/zone/tiburtino/casal-bruciato/riqualificazione-case-popolari-via-satta-roma.html",
+      "title": "Riccardo Cocciante chiude il 2026 con un concerto di Capodanno alla Nuvola",
+      "url": "https://www.romatoday.it/eventi/cocciante-concerto-capodanno-nuvola-roma.html",
       "source": "RomaToday",
-      "published": "2026-12-05T16:30:00Z",
+      "published": "2026-12-07T17:13:56Z",
+      "category": "events"
+    },
+    {
+      "title": "\"Sherlock Elf e il Mistero di Babbo Natale\" al teatro Parioli: i bimbi diventano detective",
+      "url": "https://www.romatoday.it/eventi/sherlock-elf-mistero-babbo-natale-teatro-parioli.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T17:04:30Z",
+      "category": "events"
+    },
+    {
+      "title": "Auto incendiate a Monteverde, fermato con diavolina e accendino. L'ipotesi del piromane seriale",
+      "url": "https://www.romatoday.it/cronaca/piromane-auto-monteverde.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T16:59:54Z",
+      "category": "alerts"
+    },
+    {
+      "title": "Christmas Brunch all'Hard Rock Cafe: due domeniche di festa per famiglie",
+      "url": "https://www.romatoday.it/eventi/christmas-brunch-hard-rock-cafe-dicembre.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T16:52:20Z",
+      "category": "events"
+    },
+    {
+      "title": "Bus e tram di Roma monitorati dallo spazio: Atac firma il memorandum con l'Agenzia spaziale europea",
+      "url": "https://www.romatoday.it/politica/accordo-atac-agenzia-spaziale-europea-osservazione-satelliti.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T16:41:00Z",
+      "category": "transport"
+    },
+    {
+      "title": "Nuovo corteo degli studenti a Roma il 12 dicembre, spunta il vademecum contro manganelli e taser",
+      "url": "https://www.romatoday.it/politica/protesta-studenti-roma-12-dicembre-dove.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T16:12:00Z",
       "category": "general"
     },
     {
-      "title": "Il 6 dicembre in piazza Barberini a Roma verrà accesa la Chanukkià. Che cos'è e perché è importante per gli ebrei",
-      "url": "https://www.romatoday.it/politica/accensione-chanukkia-2026-roma-quando.html",
+      "title": "Tumore al polmone e microcitoma, come funziona la diagnosi precoce senza aspettare i sintomi",
+      "url": "https://www.romatoday.it/benessere/salute/tumore-polmone-san-camillo-diagnosi-precoce.html",
       "source": "RomaToday",
-      "published": "2026-12-05T15:39:33Z",
+      "published": "2026-12-07T16:08:00Z",
       "category": "general"
     },
     {
-      "title": "In attesa del regolamento cittadino, Gualtieri dice che andrebbe messo un tetto agli affitti brevi a Roma",
-      "url": "https://www.romatoday.it/politica/tetto-affitti-brevi-roma.html",
+      "title": "Avengers Doomsday a Roma: lo spettacolo con Robert Downey Jr. alle Terme di Caracalla",
+      "url": "https://www.romatoday.it/eventi/cultura/avengers-doomsday-show-droni-robert-downey-jr-roma.html",
       "source": "RomaToday",
-      "published": "2026-12-05T15:15:00Z",
+      "published": "2026-12-07T15:04:00Z",
       "category": "general"
+    },
+    {
+      "title": "Case popolari, le Ater di Roma e del Lazio attendono il bando Invitalia per recuperare gli alloggi vuoti",
+      "url": "https://www.romatoday.it/politica/bando-invitalia-case-ater.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T15:03:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Non si fermano all'alt in via di Selva Candida: inseguimento finito contro un muro",
+      "url": "https://www.romatoday.it/zone/montemario/ottavia/fuga-carabinieri-scooter-rubato-giovani-denunciati.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T14:56:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Gta ai Parioli: semafori rossi, alta velocità, strade contromano: 44enne nei guai dopo inseguimento",
+      "url": "https://www.romatoday.it/cronaca/inseguimento-parioli-auto-rubata-arrestato.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T14:48:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Il Comune prepara il concerto di Capodanno al Circo Massimo. Conto alla rovescia per i nomi degli artisti",
+      "url": "https://www.romatoday.it/politica/concerto-capodanno-2027-roma-circo-massimo.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T14:43:00Z",
+      "category": "events"
+    },
+    {
+      "title": "Incendio a Corviale, fiamme in un attico: evacuati i residenti della scala",
+      "url": "https://www.romatoday.it/cronaca/incendio-via-degli-adimari-7-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T14:22:15Z",
+      "category": "alerts"
+    },
+    {
+      "title": "Ora le golf cart aiutano gli anziani. Al via i tour (gratuiti) su mezzi elettrici",
+      "url": "https://www.romatoday.it/attualita/tour-gratuiti-golf-cart-elettrici-anziani.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T14:00:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Acilia, 25 chili di rifiuti rimossi dal parcheggio dell'ufficio postale",
+      "url": "https://www.romatoday.it/zone/ostia/acilia/acilia-rifiuti-parcheggio-ufficio-postale-retake.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T13:52:57Z",
+      "category": "general"
+    },
+    {
+      "title": "Come funziona il lipofilling mammario a circuito chiuso testato a Roma: cosa cambia nella procedura",
+      "url": "https://www.romatoday.it/benessere/salute/primo-lipofilling-mammario-circuito-chiuso-roma.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T13:51:12Z",
+      "category": "general"
+    },
+    {
+      "title": "Riapre al pubblico il Ludus Magnus, la palestra dei gladiatori accanto al Colosseo",
+      "url": "https://www.romatoday.it/eventi/cultura/ludus-magnus-apre-pubblico-gladiatori.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T13:49:15Z",
+      "category": "general"
+    },
+    {
+      "title": "Ponte Milvio, il dj set delle polemiche è troppo popolare. E arriva il rinvio",
+      "url": "https://www.romatoday.it/zone/romanord/ponte-milvio/annullato-dj-set-ponte-milvio-perche.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T13:41:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Dai Castelli al parco di Gabii in bici: via libera alla progettazione di 22 chilometri di \"ciclopolitana\"",
+      "url": "https://www.romatoday.it/politica/progetto-pista-ciclabile-castelli-romani-porta-maggiore.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T13:30:00Z",
+      "category": "general"
+    },
+    {
+      "title": "\"Sport a Scuola\": il progetto per attività sportiva e inclusione dai 3 ai 14 anni negli istituti scolastici",
+      "url": "https://www.romatoday.it/sport/altro/sport-a-scuola-progetto-scuole-come-aderire.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T12:56:08Z",
+      "category": "general"
+    },
+    {
+      "title": "Roma-Sporting Lisbona: le probabili formazioni e dove vedere la partita",
+      "url": "https://www.romatoday.it/sport/calcio/roma-sporting-lisbona-dove-vedere-8-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T12:24:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Omicidio di Ladispoli, Grazia Rascallà uccisa dal figlio Walter. Il post su Facebook e la lite finita in tragedia",
+      "url": "https://www.romatoday.it/cronaca/grazia-rascalla-uccisa-da-walter-celletti-omicidio-ladispoli.html",
+      "source": "RomaToday",
+      "published": "2026-12-07T12:23:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Christmas 2026: The Best Artisan Panettone and Pandoro in Rome",
+      "url": "https://www.romeing.it/best-panettoni-pandori-christmas-baskets-in-rome/",
+      "source": "Romeing",
+      "published": "2026-12-07T11:14:26Z",
+      "category": "events"
+    },
+    {
+      "title": "“Christmas in Jazz”, the Christmas concert series at Casa del Jazz",
+      "url": "https://www.romeing.it/christmas-in-jazz-the-christmas-concert-series-at-casa-del-jazz/",
+      "source": "Romeing",
+      "published": "2026-12-07T10:57:33Z",
+      "category": "events"
+    },
+    {
+      "title": "Art Is Light at Rome’s Gazometro: Light Art, the Luxometro and Pistoletto’s Ice Rink",
+      "url": "https://www.romeing.it/art-is-light-gazometro-rome-ostiense/",
+      "source": "Romeing",
+      "published": "2026-12-07T09:49:21Z",
+      "category": "transport"
+    },
+    {
+      "title": "PARTITA DI CHAMPIONS ROMA-SPORTING CP - L'8 DICEMBRE METRO APERTE SINO ALL'1.30. PER VIAGGIARE C'E' IL MOBILITY PASS ATAC CHAMPIONS LEAGUE",
+      "url": "https://www.atac.roma.it/tempo-reale/champions-roma-sporting-lisbona",
+      "source": "ATAC",
+      "published": "2026-12-07T01:45:10Z",
+      "category": "transport"
+    },
+    {
+      "title": "100 Presepi at the Vatican: Rome’s holiday season must-see",
+      "url": "https://www.romeing.it/100-presepi-nativity-scenes-rome/",
+      "source": "Romeing",
+      "published": "2026-12-06T21:57:29Z",
+      "category": "events"
+    },
+    {
+      "title": "IL PIANO DELLA MOBILITA' PER LE FESTIVITA' NATALIZIE: TRE LINEE FREE, METRO E BUS POTENZIATI E L’ ABBONAMENTO SPECIALE A 10 EURO",
+      "url": "https://www.atac.roma.it/tempo-reale/il-piano-della-mobilita'-per-le-festivita'-natalizie--tre-linee-free--metro-e-bus-potenziati-e-l--abbonamento-speciale-a-10-euro",
+      "source": "ATAC",
+      "published": "2026-12-06T17:11:44Z",
+      "category": "transport"
     },
     {
       "title": "AURA at PM23: Valentino Garavani and Ewa Juszkiewicz Reimagine Beauty",
@@ -190,47 +225,12 @@
       "source": "Romeing",
       "published": "2026-12-04T10:18:05Z",
       "category": "events"
-    },
-    {
-      "title": "Colle Oppio: The Park Next to the Colosseum Most Visitors Miss",
-      "url": "https://www.romeing.it/colle-oppio-the-park-next-to-the-colosseum-most-visitors-miss/",
-      "source": "Romeing",
-      "published": "2026-12-02T11:15:23Z",
-      "category": "events"
-    },
-    {
-      "title": "Where to Watch Stand-Up Comedy in Rome: The Best Comedy Clubs and Shows",
-      "url": "https://www.romeing.it/where-to-watch-stand-up-comedy-in-rome-the-best-comedy-clubs-and-shows/",
-      "source": "Romeing",
-      "published": "2026-12-02T09:38:04Z",
-      "category": "events"
-    },
-    {
-      "title": "Christmas in Rome 2026: Things to Do, Trees & Lights",
-      "url": "https://www.romeing.it/top-10-things-christmas-rome/",
-      "source": "Romeing",
-      "published": "2026-12-01T14:15:31Z",
-      "category": "events"
-    },
-    {
-      "title": "NYE Party in Rome 2026 at The Race Club Roma Speakeasy",
-      "url": "https://www.romeing.it/nye-speakeasy-rome/",
-      "source": "Romeing",
-      "published": "2026-12-01T09:53:55Z",
-      "category": "events"
-    },
-    {
-      "title": "What’s it actually like to work from Rome as a digital nomad",
-      "url": "https://www.romeing.it/whats-it-actually-like-to-work-from-rome-as-a-digital-nomad/",
-      "source": "Romeing",
-      "published": "2026-12-01T08:43:52Z",
-      "category": "events"
     }
   ],
   "sources": {
     "RomaToday": 25,
     "Wanted in Rome": "unavailable",
-    "Romeing": 6,
-    "ATAC": 1
+    "Romeing": 10,
+    "ATAC": 2
   }
 }
