@@ -1,180 +1,166 @@
 {
-  "updated": "2026-12-13T21:47:18Z",
+  "updated": "2026-12-15T01:57:55Z",
   "automatic": true,
   "articles": [
     {
-      "title": "Prima Porta, donna in visita al cimitero trova un cinghiale che si aggira tra le tombe",
-      "url": "https://www.romatoday.it/zone/romanord/prima-porta/cinghiale-cimitero-prima-porta-13-dicembre.html",
+      "title": "Ricoverata a Roma dopo un malore, poi il lieto fine: turista austriaca torna in patria col suo cane",
+      "url": "https://www.romatoday.it/cronaca/anziana-turista-ospedale-torna-casa-con-cane.html",
       "source": "RomaToday",
-      "published": "2026-12-13T16:48:40Z",
+      "published": "2026-12-14T22:09:00Z",
       "category": "general"
     },
     {
-      "title": "Coldiretti invade piazza San Pietro: 15mila agricoltori da papa Leone per chiedere pace e stop al riarmo",
-      "url": "https://www.romatoday.it/attualita/papa-leone-angelus-agricoltori-coldiretti.html",
+      "title": "\"Stop ai set cinematografici che tolgono parcheggi\": la proposta per decongestionare il Pigneto",
+      "url": "https://www.romatoday.it/zone/pigneto/pigneto-senza-parcheggi-riprese-cinematografiche-cantieri.html",
       "source": "RomaToday",
-      "published": "2026-12-13T16:08:03Z",
+      "published": "2026-12-14T21:38:00Z",
       "category": "general"
     },
     {
-      "title": "Metro D, via libera al tracciato definitivo con 27 stazioni e 28 chilometri di binari: ora tocca al Governo mettere i fondi",
-      "url": "https://www.romatoday.it/politica/metro-d-roma-tracciato-definitivo.html",
+      "title": "Carichi di droga sull'auto a noleggio: in manette padre e figlio",
+      "url": "https://www.romatoday.it/cronaca/padre-figlio-cocaina-hashish-auto-noleggio-civitavecchia.html",
       "source": "RomaToday",
-      "published": "2026-12-13T15:35:02Z",
+      "published": "2026-12-14T21:33:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Due nuovi appartamenti Pnrr per il “Dopo di noi”. Salgono a nove gli immobili sociali a Montesacro",
+      "url": "https://www.romatoday.it/zone/montesacro/tufello/nuovi-appartamenti-dopo-di-noi.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T21:20:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Chi era Valerio Merra, il giovane di 21 anni morto in un incidente stradale a Cerveteri",
+      "url": "https://www.romatoday.it/cronaca/incidente-stradale/valerio-merra-chi-era.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T21:06:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Dragoncello, taglio del nastro per il nuovo playground. Onorato: \"Dove c'era solo degrado, si farà sport gratuitamente\"",
+      "url": "https://www.romatoday.it/zone/ostia/acilia/dragoncello-playground-via-ruspoli.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T21:01:00Z",
+      "category": "general"
+    },
+    {
+      "title": "La commissione antimafia si riunisce (senza i residenti) a Quarticciolo. Colosimo: \"Chi intimidisce deve avere paura di noi\"",
+      "url": "https://www.romatoday.it/zone/centocelle/quarticciolo/commissione-antimafia-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T19:14:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Cosa succede ora ai trenta ettari della Riserva dell’Aniene dopo la seconda asta deserta",
+      "url": "https://www.romatoday.it/zone/montesacro/citta-giardino/seconda-asta-deserta-riserva-aniene.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T17:39:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Contromano sulla rampa del Gra, tredici frontali tra Settebagni e Bel Poggio",
+      "url": "https://www.romatoday.it/zone/montesacro/altre/contromano-sulla-rampa-del-gra-settebagni.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T17:32:00Z",
+      "category": "general"
+    },
+    {
+      "title": "È morto il professor Luigi Campanella, era stato direttore del dipartimento di Chimica",
+      "url": "https://www.romatoday.it/cronaca/morto-luigi-campanella-chimico-sapienza.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T17:31:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Incrocio da incubo all’Infernetto: davanti la scuola c’è un incidente al mese. Ora il municipio corre ai ripari",
+      "url": "https://www.romatoday.it/zone/ostia/infernetto/incrocio-incubo-davanti-scuola-arriva-semaforo.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T17:25:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Ciclabile di via Agnelli, retromarcia sul tracciato: resta su strada. ll tracciamento partirà dopo le festività natalizie",
+      "url": "https://www.romatoday.it/zone/monteverde/ciclabile-agnelli-cambio-progetto.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T17:06:51Z",
+      "category": "general"
+    },
+    {
+      "title": "Neanche Atreju salva il centrodestra dal nulla. A Roma il candidato sindaco ancora non c'è: Meloni è \"distratta\" dal voto anticipato",
+      "url": "https://www.romatoday.it/politica/elezioni/roma-2027-comunali/candidato-centrodestra-roma-chi-hanno-deciso.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T16:45:00Z",
+      "category": "general"
+    },
+    {
+      "title": "San Lorenzo Blues Festival, 13esima edizione",
+      "url": "https://www.romatoday.it/eventi/san-lorenzo-blues-festival-16-gennaio-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T16:19:01Z",
+      "category": "events"
+    },
+    {
+      "title": "Raid vandalico al municipio XI: divelta una statua e distrutta una vetrata",
+      "url": "https://www.romatoday.it/cronaca/atti-vandalici-municipio-arvalia-corviale.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T16:11:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Attività e visite didattiche per bambini e famiglie con Cicero in Rome",
+      "url": "https://www.romatoday.it/eventi/attivita-visite-didattiche-famiglie-cicero-in-rome-19-20-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T15:31:15Z",
+      "category": "general"
+    },
+    {
+      "title": "Faith No More e Ghost al Traffic Live",
+      "url": "https://www.romatoday.it/eventi/faith-no-more-ghost-traffic-live-5-gennaio-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-14T15:29:48Z",
       "category": "transport"
     },
     {
-      "title": "Stretta dei carabinieri a Porta Portese, tra furti nei negozi e spaccio",
-      "url": "https://www.romatoday.it/cronaca/furti-porta-portese-arresti.html",
+      "title": "Invincible Fest 27 live a Hacienda Roma",
+      "url": "https://www.romatoday.it/eventi/invincible-fest-27-live-hacienda-15-17-aprile-2027.html",
       "source": "RomaToday",
-      "published": "2026-12-13T15:07:41Z",
+      "published": "2026-12-14T15:23:17Z",
       "category": "general"
     },
     {
-      "title": "Derby, Gasperini furioso contro l'arbitro: \"Gol annullato incomprensibile, trattenuta su Malen è tremenda\"",
-      "url": "https://www.romatoday.it/sport/calcio/derby-lazio-roma-dichiarazioni-gasperini.html",
+      "title": "Roma nella \"Serie A\" mondiale contro il caldo e l'inquinamento: perché la Capitale ha superato tutte le altre città italiane",
+      "url": "https://www.romatoday.it/politica/roma-capitale-clima-unica-citta-italiana-premiata-impegno.html",
       "source": "RomaToday",
-      "published": "2026-12-13T14:38:03Z",
+      "published": "2026-12-14T15:23:00Z",
       "category": "general"
     },
     {
-      "title": "Domani 14 dicembre sciopero agli aeroporti di Fiumicino e Ciampino: voli a rischio",
-      "url": "https://www.romatoday.it/attualita/domani-sciopero-aeroporti-fiumicino-ciampino-roma-14-dicembre.html",
+      "title": "Festival di Roma della canzone d'autore: speciale dedicato a Natale Cantautori",
+      "url": "https://www.romatoday.it/eventi/festival-roma-canzone-autore-natale-cantautori.html",
       "source": "RomaToday",
-      "published": "2026-12-13T14:20:54Z",
-      "category": "transport"
+      "published": "2026-12-14T15:19:23Z",
+      "category": "events"
     },
     {
-      "title": "Sacerdoti calabresi derubati a Roma: svaligiati i furgoni",
-      "url": "https://www.romatoday.it/cronaca/furto-sacerdoti-calabria-roma-basilica-san-paolo.html",
+      "title": "Federsanità Anci Lazio, il Dg del San Camillo Forlanini Aliquò entra nel direttivo",
+      "url": "https://www.romatoday.it/benessere/salute/aliquo-san-camillo-federsanita-anci-lazio-direttivo.html",
       "source": "RomaToday",
-      "published": "2026-12-13T14:20:30Z",
+      "published": "2026-12-14T15:18:39Z",
       "category": "general"
     },
     {
-      "title": "Magliana, occupazione abusiva nell'appartamento dell'Inps: scatta lo sgombero",
-      "url": "https://www.romatoday.it/zone/arvalia/magliana/appartamento-occupato-inps-magliana-sgombero.html",
+      "title": "Corso Trieste, perché il ritorno dei pini è un evento (quasi) straordinario",
+      "url": "https://www.romatoday.it/zone/parioli/trieste/nuovi-pini-corso-trieste.html",
       "source": "RomaToday",
-      "published": "2026-12-13T13:33:11Z",
-      "category": "transport"
+      "published": "2026-12-14T15:15:00Z",
+      "category": "events"
     },
     {
-      "title": "Fiumicino, carabiniere fuori servizio travolto da un camion dopo una lite per la viabilità",
-      "url": "https://www.romatoday.it/cronaca/carabiniere-investito-camion-via-della-scafa-fiumicino.html",
+      "title": "Coez al Circo Massimo per la prima volta: \"Faccio un casino\"",
+      "url": "https://www.romatoday.it/eventi/cultura/coez-circo-massimo-10-luglio-2027.html",
       "source": "RomaToday",
-      "published": "2026-12-13T12:39:37Z",
-      "category": "transport"
-    },
-    {
-      "title": "Tor Pignattara, tensione davanti alla scuola Pisacane per il banchetto della Lega. Caliste: \"Vogliono fare come c**** gli pare\"",
-      "url": "https://www.romatoday.it/cronaca/banchetto-lega-islam-carlo-pisacane.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T11:52:29Z",
-      "category": "general"
-    },
-    {
-      "title": "Lazio-Roma, il giornalista Klaus Davi circondato e picchiato fuori dall'Olimpico. Derubata una troupe di RaiNews24",
-      "url": "https://www.romatoday.it/cronaca/klaus-davi-picchiato-lazio-roma-derubata-troupe-rai.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T11:48:58Z",
-      "category": "general"
-    },
-    {
-      "title": "Lazio-Roma, le coreografie",
-      "url": "https://www.romatoday.it/sport/lazio-roma-derby-coreografie-13-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T10:41:38Z",
-      "category": "general"
-    },
-    {
-      "title": "Gol, proteste e tante emozioni: la Lazio si aggiudica il derby e stacca la Roma in classifica",
-      "url": "https://www.romatoday.it/sport/calcio/lazio-roma-diretta-oggi-13-dicembre.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T10:35:37Z",
-      "category": "alerts"
-    },
-    {
-      "title": "Metro A, B e B1, il Consiglio di Stato aggiudica definitivamente l'appalto per le pulizie da 36,2 milioni di euro",
-      "url": "https://www.romatoday.it/politica/sentenza-consiglio-di-stato-appalto-pulizia-metro-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T10:23:16Z",
-      "category": "transport"
-    },
-    {
-      "title": "Marconi, donna derubata del cellulare da un ladro in sedia a rotelle",
-      "url": "https://www.romatoday.it/cronaca/ladro-carrozzina-furto-viale-marconi.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T09:44:42Z",
-      "category": "general"
-    },
-    {
-      "title": "Incendio a Capena: fiamme in una villetta",
-      "url": "https://www.romatoday.it/cronaca/incendio-capena-oggi-via-scoranello.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T09:20:49Z",
-      "category": "alerts"
-    },
-    {
-      "title": "Omicidio del buttafuori \"Mido\" sulla via Ostiense: arrestato il presunto killer",
-      "url": "https://www.romatoday.it/cronaca/omicidio-mido-buttafuori-arresto.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T08:39:48Z",
-      "category": "general"
-    },
-    {
-      "title": "L'ultimo saluto a Ice One nella Chiesa degli Artisti: le firme sulla bara e la base di \"Quelli che benpensano\"",
-      "url": "https://www.romatoday.it/cronaca/ice-one-funerale-12-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T08:11:08Z",
-      "category": "general"
-    },
-    {
-      "title": "Corteo a Roma, guerriglia tra via Labicana e via Merulana. Scontri, cariche, bombe carta e feriti",
-      "url": "https://www.romatoday.it/cronaca/scontri-roma-12-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T07:16:55Z",
-      "category": "general"
-    },
-    {
-      "title": "Dentro Casal Bruciato, dove esplodono le bombe ma c'è chi prova a ricostruire una comunità",
-      "url": "https://www.romatoday.it/dossier/sociale/casal-bruciato-reportage-degrado-case-popolari-.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T06:29:00Z",
-      "category": "general"
-    },
-    {
-      "title": "È il giorno del derby, tutto su Lazio-Roma: formazioni, dove vederla, misure di sicurezza e le strade chiuse",
-      "url": "https://www.romatoday.it/cronaca/oggi-derby-lazio-roma-13-dicembre.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T05:40:00Z",
-      "category": "alerts"
-    },
-    {
-      "title": "“Ero arrivato a non avere più soldi”. Una Chiesa evangelica di Tor Tre Teste e il peso della decima sulla vita dei fedeli",
-      "url": "https://www.romatoday.it/dossier/potere/chiesa-parola-della-grazia-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-13T05:17:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Prima Porta, via il degrado dall'area di via Concesio: arriveranno parcheggi gratuiti",
-      "url": "https://www.romatoday.it/zone/romanord/prima-porta/bonifica-parcheggio-via-concesio-14-dicembre.html",
-      "source": "RomaToday",
-      "published": "2026-12-12T16:37:11Z",
-      "category": "general"
-    },
-    {
-      "title": "George e Amal Clooney premiati in Campidoglio: \"La difesa dei diritti umani richiede coraggio\"",
-      "url": "https://www.romatoday.it/attualita/george-amal-clooney-premio-campidoglio-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-12T15:38:10Z",
-      "category": "general"
-    },
-    {
-      "title": "Esplosione nella notte: banditi fanno saltare lo sportello Postamat",
-      "url": "https://www.romatoday.it/cronaca/esplosione-bancomat-piazza-colleverde-guidonia.html",
-      "source": "RomaToday",
-      "published": "2026-12-12T15:02:13Z",
+      "published": "2026-12-14T14:30:43Z",
       "category": "general"
     },
     {
@@ -225,12 +211,26 @@
       "source": "Romeing",
       "published": "2026-12-09T10:46:36Z",
       "category": "events"
+    },
+    {
+      "title": "New Year’s Eve in Rome 2026/2027: Dinners, Parties, Shows and Fireworks",
+      "url": "https://www.romeing.it/newyearseverome/",
+      "source": "Romeing",
+      "published": "2026-12-09T09:00:44Z",
+      "category": "events"
+    },
+    {
+      "title": "Christmas 2026: The Best Artisan Panettone and Pandoro in Rome",
+      "url": "https://www.romeing.it/best-panettoni-pandori-christmas-baskets-in-rome/",
+      "source": "Romeing",
+      "published": "2026-12-07T11:14:26Z",
+      "category": "events"
     }
   ],
   "sources": {
-    "RomaToday": 25,
+    "RomaToday": 23,
     "Wanted in Rome": "unavailable",
     "Romeing": 10,
-    "ATAC": 2
+    "ATAC": 1
   }
 }
