@@ -1,166 +1,173 @@
 {
-  "updated": "2026-12-15T01:57:55Z",
+  "updated": "2026-12-16T02:24:43Z",
   "automatic": true,
   "articles": [
     {
-      "title": "Ricoverata a Roma dopo un malore, poi il lieto fine: turista austriaca torna in patria col suo cane",
-      "url": "https://www.romatoday.it/cronaca/anziana-turista-ospedale-torna-casa-con-cane.html",
+      "title": "Non era una semplice casalinga. Chi è Liliana Casamonica e la mappa del suo tesoro (nascosto)",
+      "url": "https://www.romatoday.it/dossier/criminalita/liliana-casamonica-chi-e.html",
       "source": "RomaToday",
-      "published": "2026-12-14T22:09:00Z",
+      "published": "2026-12-15T23:13:00Z",
       "category": "general"
     },
     {
-      "title": "\"Stop ai set cinematografici che tolgono parcheggi\": la proposta per decongestionare il Pigneto",
-      "url": "https://www.romatoday.it/zone/pigneto/pigneto-senza-parcheggi-riprese-cinematografiche-cantieri.html",
+      "title": "Spari a Tor Bella Monaca: uomo ferito alle gambe. È il secondo agguato in 24 ore",
+      "url": "https://www.romatoday.it/cronaca/spari-tor-bella-monaca-gambizzato-via-quaglia-15-dicembre-2026.html",
       "source": "RomaToday",
-      "published": "2026-12-14T21:38:00Z",
+      "published": "2026-12-15T21:43:02Z",
       "category": "general"
     },
     {
-      "title": "Carichi di droga sull'auto a noleggio: in manette padre e figlio",
-      "url": "https://www.romatoday.it/cronaca/padre-figlio-cocaina-hashish-auto-noleggio-civitavecchia.html",
+      "title": "Inaugurato e subito imbrattato: il nuovo maxi murale del Pigneto nel mirino dei vandali",
+      "url": "https://www.romatoday.it/zone/pigneto/murale-piazza-eratostene-vandalizzato-perche.html",
       "source": "RomaToday",
-      "published": "2026-12-14T21:33:00Z",
+      "published": "2026-12-15T21:05:00Z",
       "category": "general"
     },
     {
-      "title": "Due nuovi appartamenti Pnrr per il “Dopo di noi”. Salgono a nove gli immobili sociali a Montesacro",
-      "url": "https://www.romatoday.it/zone/montesacro/tufello/nuovi-appartamenti-dopo-di-noi.html",
+      "title": "Da largo Perestrello a viale della Primavera: ruspe in azione per demolire i vecchi chioschi abbandonati",
+      "url": "https://www.romatoday.it/zone/centocelle/demolizione-chioschi-municipio-v-dove.html",
       "source": "RomaToday",
-      "published": "2026-12-14T21:20:00Z",
+      "published": "2026-12-15T18:06:00Z",
       "category": "general"
     },
     {
-      "title": "Chi era Valerio Merra, il giovane di 21 anni morto in un incidente stradale a Cerveteri",
-      "url": "https://www.romatoday.it/cronaca/incidente-stradale/valerio-merra-chi-era.html",
+      "title": "As Roma, si ferma anche Molina. Sulla fasce è emergenza totale",
+      "url": "https://www.romatoday.it/sport/calcio/molina-infortunio-roma-tre-settimane.html",
       "source": "RomaToday",
-      "published": "2026-12-14T21:06:00Z",
+      "published": "2026-12-15T17:57:52Z",
+      "category": "alerts"
+    },
+    {
+      "title": "Mobilità urbana, 9 su 10 pronti a cambiare abitudini ma solo se il sistema è semplice",
+      "url": "https://www.romatoday.it/benessere/salute/one-health-mobility-report-campus-bio-medico.html",
+      "source": "RomaToday",
+      "published": "2026-12-15T16:20:00Z",
       "category": "general"
     },
     {
-      "title": "Dragoncello, taglio del nastro per il nuovo playground. Onorato: \"Dove c'era solo degrado, si farà sport gratuitamente\"",
-      "url": "https://www.romatoday.it/zone/ostia/acilia/dragoncello-playground-via-ruspoli.html",
+      "title": "LaborDì, 1.600 giovani incontrano 60 aziende per orientarsi nel mondo del lavoro",
+      "url": "https://www.romatoday.it/formazione/labordi-giovani-aziende-orientamento-lavoro.html",
       "source": "RomaToday",
-      "published": "2026-12-14T21:01:00Z",
+      "published": "2026-12-15T16:18:00Z",
       "category": "general"
     },
     {
-      "title": "La commissione antimafia si riunisce (senza i residenti) a Quarticciolo. Colosimo: \"Chi intimidisce deve avere paura di noi\"",
-      "url": "https://www.romatoday.it/zone/centocelle/quarticciolo/commissione-antimafia-dicembre-2026.html",
+      "title": "A Roma l'inquinamento rischia di superare i valori limite, il Comune chiede di limitare l'uso delle auto",
+      "url": "https://www.romatoday.it/politica/inquinamento-sopra-limiti-roma-dicembre-2026-auto.html",
       "source": "RomaToday",
-      "published": "2026-12-14T19:14:00Z",
+      "published": "2026-12-15T16:15:00Z",
       "category": "general"
     },
     {
-      "title": "Cosa succede ora ai trenta ettari della Riserva dell’Aniene dopo la seconda asta deserta",
-      "url": "https://www.romatoday.it/zone/montesacro/citta-giardino/seconda-asta-deserta-riserva-aniene.html",
+      "title": "Una pista di ghiaccio a Colle Oppio: pattinaggio e curling gratuiti con vista Colosseo",
+      "url": "https://www.romatoday.it/sport/ghiaccio-colle-oppio-pattinaggio-curling-gratuiti.html",
       "source": "RomaToday",
-      "published": "2026-12-14T17:39:00Z",
+      "published": "2026-12-15T16:12:49Z",
       "category": "general"
     },
     {
-      "title": "Contromano sulla rampa del Gra, tredici frontali tra Settebagni e Bel Poggio",
-      "url": "https://www.romatoday.it/zone/montesacro/altre/contromano-sulla-rampa-del-gra-settebagni.html",
+      "title": "Lazio, 20 milioni per le garanzie alle Pmi: finanziamenti attivabili fino a 170 milioni",
+      "url": "https://www.romatoday.it/economia/lazio-fondo-garanzia-pmi-20-milioni.html",
       "source": "RomaToday",
-      "published": "2026-12-14T17:32:00Z",
+      "published": "2026-12-15T15:59:31Z",
       "category": "general"
     },
     {
-      "title": "È morto il professor Luigi Campanella, era stato direttore del dipartimento di Chimica",
-      "url": "https://www.romatoday.it/cronaca/morto-luigi-campanella-chimico-sapienza.html",
+      "title": "Picchia e minaccia la figlia con un coltello, mamma in manette all'Appio Latino",
+      "url": "https://www.romatoday.it/cronaca/picchia-minaccia-figlia-coltello-appio-latino.html",
       "source": "RomaToday",
-      "published": "2026-12-14T17:31:00Z",
+      "published": "2026-12-15T15:31:00Z",
       "category": "general"
     },
     {
-      "title": "Incrocio da incubo all’Infernetto: davanti la scuola c’è un incidente al mese. Ora il municipio corre ai ripari",
-      "url": "https://www.romatoday.it/zone/ostia/infernetto/incrocio-incubo-davanti-scuola-arriva-semaforo.html",
+      "title": "Rinnovo dei veicoli commerciali inquinanti, la Regione raddoppia il contributo a fondo perduto: ecco come ottenerlo",
+      "url": "https://www.romatoday.it/politica/contributo-acquisto-fondo-perduto-veicoli-commerciali-lazio.html",
       "source": "RomaToday",
-      "published": "2026-12-14T17:25:00Z",
+      "published": "2026-12-15T15:29:00Z",
       "category": "general"
     },
     {
-      "title": "Ciclabile di via Agnelli, retromarcia sul tracciato: resta su strada. ll tracciamento partirà dopo le festività natalizie",
-      "url": "https://www.romatoday.it/zone/monteverde/ciclabile-agnelli-cambio-progetto.html",
+      "title": "Riconosce le scarpe rubate in casa e viene accoltellato dal branco: arrestato un 20enne",
+      "url": "https://www.romatoday.it/cronaca/tentato-omicidio-accoltellato-nettuno-halloween-quinto-arresto.html",
       "source": "RomaToday",
-      "published": "2026-12-14T17:06:51Z",
+      "published": "2026-12-15T15:22:19Z",
       "category": "general"
     },
     {
-      "title": "Neanche Atreju salva il centrodestra dal nulla. A Roma il candidato sindaco ancora non c'è: Meloni è \"distratta\" dal voto anticipato",
-      "url": "https://www.romatoday.it/politica/elezioni/roma-2027-comunali/candidato-centrodestra-roma-chi-hanno-deciso.html",
+      "title": "\"Nino Migliori. Codice Tempo\" al Museo Nazionale Romano-Palazzo Altemps",
+      "url": "https://www.romatoday.it/eventi/nino-migliori-codice-tempo-museo-nazionale-romano-palazzo-altemps.html",
       "source": "RomaToday",
-      "published": "2026-12-14T16:45:00Z",
-      "category": "general"
-    },
-    {
-      "title": "San Lorenzo Blues Festival, 13esima edizione",
-      "url": "https://www.romatoday.it/eventi/san-lorenzo-blues-festival-16-gennaio-2027.html",
-      "source": "RomaToday",
-      "published": "2026-12-14T16:19:01Z",
+      "published": "2026-12-15T15:21:37Z",
       "category": "events"
     },
     {
-      "title": "Raid vandalico al municipio XI: divelta una statua e distrutta una vetrata",
-      "url": "https://www.romatoday.it/cronaca/atti-vandalici-municipio-arvalia-corviale.html",
+      "title": "Edoardo Leo e la figlia Anita insieme nel film \"Senza Volto\": è il debutto dell'attrice",
+      "url": "https://www.romatoday.it/eventi/cultura/edoardo-leo-figlia-anita-senza-volto-netflix.html",
       "source": "RomaToday",
-      "published": "2026-12-14T16:11:00Z",
+      "published": "2026-12-15T15:17:00Z",
       "category": "general"
     },
     {
-      "title": "Attività e visite didattiche per bambini e famiglie con Cicero in Rome",
-      "url": "https://www.romatoday.it/eventi/attivita-visite-didattiche-famiglie-cicero-in-rome-19-20-dicembre-2026.html",
+      "title": "Nel parco dell’Eur c’è una scarpata che finisce nel vuoto. I cittadini chiedono la messa in sicurezza",
+      "url": "https://www.romatoday.it/zone/eur/parco-eur-messa-in-sicurezza-scarpata-viale-oceania.html",
       "source": "RomaToday",
-      "published": "2026-12-14T15:31:15Z",
+      "published": "2026-12-15T15:09:00Z",
+      "category": "alerts"
+    },
+    {
+      "title": "“Pet Carpet, un riciclo da Oscar”, la campagna per donare cucce e coperte agli animali nei rifugi",
+      "url": "https://www.romatoday.it/eventi/pet-carpet-riciclo-oscar-campagna-animali-rifugi-14-dicembre-6-gennaio-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-15T15:06:23Z",
       "category": "general"
     },
     {
-      "title": "Faith No More e Ghost al Traffic Live",
-      "url": "https://www.romatoday.it/eventi/faith-no-more-ghost-traffic-live-5-gennaio-2026.html",
+      "title": "Caro voli per Natale, da Roma tariffe fino a quattro volte più alte verso il Sud",
+      "url": "https://www.romatoday.it/economia/aumento-costo-voli-roma-natale-2026.html",
       "source": "RomaToday",
-      "published": "2026-12-14T15:29:48Z",
-      "category": "transport"
-    },
-    {
-      "title": "Invincible Fest 27 live a Hacienda Roma",
-      "url": "https://www.romatoday.it/eventi/invincible-fest-27-live-hacienda-15-17-aprile-2027.html",
-      "source": "RomaToday",
-      "published": "2026-12-14T15:23:17Z",
-      "category": "general"
-    },
-    {
-      "title": "Roma nella \"Serie A\" mondiale contro il caldo e l'inquinamento: perché la Capitale ha superato tutte le altre città italiane",
-      "url": "https://www.romatoday.it/politica/roma-capitale-clima-unica-citta-italiana-premiata-impegno.html",
-      "source": "RomaToday",
-      "published": "2026-12-14T15:23:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Festival di Roma della canzone d'autore: speciale dedicato a Natale Cantautori",
-      "url": "https://www.romatoday.it/eventi/festival-roma-canzone-autore-natale-cantautori.html",
-      "source": "RomaToday",
-      "published": "2026-12-14T15:19:23Z",
+      "published": "2026-12-15T15:06:00Z",
       "category": "events"
     },
     {
-      "title": "Federsanità Anci Lazio, il Dg del San Camillo Forlanini Aliquò entra nel direttivo",
-      "url": "https://www.romatoday.it/benessere/salute/aliquo-san-camillo-federsanita-anci-lazio-direttivo.html",
+      "title": "\"Presi a manganellate in testa senza motivo\". Il racconto di due studenti sugli scontri del 12 dicembre",
+      "url": "https://www.romatoday.it/cronaca/corteo-12-dicembre-roma-studenti-picchiati-testimonianze.html",
       "source": "RomaToday",
-      "published": "2026-12-14T15:18:39Z",
+      "published": "2026-12-15T15:01:00Z",
       "category": "general"
     },
     {
-      "title": "Corso Trieste, perché il ritorno dei pini è un evento (quasi) straordinario",
-      "url": "https://www.romatoday.it/zone/parioli/trieste/nuovi-pini-corso-trieste.html",
+      "title": "Più posti letto e nuovi spazi: al Sant'Andrea riorganizzazione da 40 milioni. Cosa cambia per i pazienti",
+      "url": "https://www.romatoday.it/politica/nuovi-spazi-ospedale-sant-andrea-cosa-cambia.html",
       "source": "RomaToday",
-      "published": "2026-12-14T15:15:00Z",
+      "published": "2026-12-15T14:59:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Cosa prevede il nuovo accordo triennale per \"Casa di Leda\", la struttura per madri detenute con figli a Roma",
+      "url": "https://www.romatoday.it/zone/eur/rinnovo-servizio-casa-leda-eur.html",
+      "source": "RomaToday",
+      "published": "2026-12-15T14:55:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Espulsione Gasperini al derby: la decisione del giudice sportivo",
+      "url": "https://www.romatoday.it/sport/calcio/gasperini-espulso-derby-due-turni-squalifica.html",
+      "source": "RomaToday",
+      "published": "2026-12-15T14:48:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Transenne a Villa Pamphilj, al via il restyling del Giardino del Teatro: “Sarà una meraviglia”",
+      "url": "https://www.romatoday.it/zone/monteverde/monteverde/villa-pamphilj-partono-lavori-giardino-del-teatro.html",
+      "source": "RomaToday",
+      "published": "2026-12-15T14:42:33Z",
       "category": "events"
     },
     {
-      "title": "Coez al Circo Massimo per la prima volta: \"Faccio un casino\"",
-      "url": "https://www.romatoday.it/eventi/cultura/coez-circo-massimo-10-luglio-2027.html",
+      "title": "Lazza live al Palazzo dello Sport",
+      "url": "https://www.romatoday.it/eventi/lazza-palazzo-sport-9-maggio-2027.html",
       "source": "RomaToday",
-      "published": "2026-12-14T14:30:43Z",
+      "published": "2026-12-15T14:39:16Z",
       "category": "general"
     },
     {
@@ -218,19 +225,12 @@
       "source": "Romeing",
       "published": "2026-12-09T09:00:44Z",
       "category": "events"
-    },
-    {
-      "title": "Christmas 2026: The Best Artisan Panettone and Pandoro in Rome",
-      "url": "https://www.romeing.it/best-panettoni-pandori-christmas-baskets-in-rome/",
-      "source": "Romeing",
-      "published": "2026-12-07T11:14:26Z",
-      "category": "events"
     }
   ],
   "sources": {
-    "RomaToday": 23,
+    "RomaToday": 24,
     "Wanted in Rome": "unavailable",
-    "Romeing": 10,
+    "Romeing": 7,
     "ATAC": 1
   }
 }
