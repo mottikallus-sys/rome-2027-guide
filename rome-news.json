@@ -1,174 +1,195 @@
 {
-  "updated": "2026-12-22T14:12:22Z",
+  "updated": "2026-12-23T13:55:56Z",
   "automatic": true,
   "articles": [
     {
-      "title": "Tor Bella Monaca, 16 attraversamenti protetti su via dell'Archeologia per salvare i pedoni e fermare le corse clandestine",
-      "url": "https://www.romatoday.it/politica/lavori-via-dell-archeologia-16-attraversamenti-pedonali.html",
+      "title": "I Grottoni del Campidoglio aprono per la prima volta al pubblico. Gualtieri: \"Luogo straordinario restituito alla città\"",
+      "url": "https://www.romatoday.it/eventi/cultura/grottoni-campidoglio-aprono-pubblico.html",
       "source": "RomaToday",
-      "published": "2026-12-22T13:40:45Z",
+      "published": "2026-12-23T13:46:00Z",
       "category": "general"
     },
     {
-      "title": "Ricercato in Europa per traffico di droga, scovato a Roma mentre passeggia all'Aventino",
-      "url": "https://www.romatoday.it/cronaca/ricercato-droga-germania-arresto-roma.html",
+      "title": "Nomentano, chiude la storica edicola di via Pavia: “Non ne vale più la pena”",
+      "url": "https://www.romatoday.it/zone/nomentano/bologna/addio-edicola-calzini-dopo-quaranta-anni.html",
       "source": "RomaToday",
-      "published": "2026-12-22T13:23:00Z",
+      "published": "2026-12-23T13:36:00Z",
+      "category": "general"
+    },
+    {
+      "title": "VIDEO | Gli auguri di Natale del comandante dei carabinieri: \"Regalo più prezioso è il tempo che dedichiamo agli altri\"",
+      "url": "https://www.romatoday.it/attualita/auguri-comandante-carabinieri-natale-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T13:27:35Z",
+      "category": "events"
+    },
+    {
+      "title": "Ex titolari camuffati da dipendenti. Lo stratagemma non funziona più, chiuso (ancora) il bar delle risse sulla Casilina",
+      "url": "https://www.romatoday.it/zone/pigneto/torpignattara/chiuso-bar-marylin-kokus-via-casilina.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T13:22:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Rapina choc al Collatino: 16enne picchia donna e la fa cadere sul cane. Morto l'animale",
+      "url": "https://www.romatoday.it/zone/pigneto/collatino/rapina-donna-collatino-morto-cane.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T12:59:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Non solo Luis Hernique: per l'esterno di Gasperini la Roma guarda (di nuovo) Rafa Leao",
+      "url": "https://www.romatoday.it/sport/calciomercato/roma-rafa-leao-galatasaray.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T12:42:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Casal Bianco, partito il cantiere per rilanciare l'impianto sportivo chiuso: era una ferita aperta nel quartiere",
+      "url": "https://www.romatoday.it/zone/tiburtino/settecamini/casal-bianco-partito-cantiere-riqualificazione-impianto-sportivo.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T12:21:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Loreta Renzi scomparsa a Colleferro: l'appello per ritrovarla",
+      "url": "https://www.romatoday.it/zone/montiprenestini/loreta-renzi-scomparsa-colleferro.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T12:07:56Z",
+      "category": "general"
+    },
+    {
+      "title": "La Lazio low cost vale oro: 70 milioni per battere l'Inter e per comandare la Serie A",
+      "url": "https://www.romatoday.it/sport/calcio/lazio-valore-squadra-battuto-inter-supercoppa.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T11:40:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Maxi blitz con elicotteri a Roma, 15 perquisizioni dopo le bombe. Arrestati due fratelli vittime di attentato",
+      "url": "https://www.romatoday.it/cronaca/roma-blitz-bombe-oggi-23-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T11:29:36Z",
+      "category": "general"
+    },
+    {
+      "title": "Palazzo Merulana aperto durante le festività: mostre temporanee e collezione permanente da visitare",
+      "url": "https://www.romatoday.it/eventi/palazzo-merulana-mostre-aperte-festivita-natale-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T11:22:15Z",
+      "category": "general"
+    },
+    {
+      "title": "Charlotte e Theodore allo Spazio Diamante",
+      "url": "https://www.romatoday.it/eventi/charlotte-theodore-spazio-diamante-5-10-gennaio-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T11:15:22Z",
+      "category": "general"
+    },
+    {
+      "title": "Incidente in via Ardeatina: pedone investito da un automobilista, morto 69enne",
+      "url": "https://www.romatoday.it/cronaca/incidente-stradale/morto-via-ardeatina-oggi-23-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T11:00:42Z",
+      "category": "general"
+    },
+    {
+      "title": "Riccardo Cavola morto sul lavoro, salvate altre vite con il trapianto degli organi",
+      "url": "https://www.romatoday.it/cronaca/riccardo-cavola-morto-lavoro-donazione-organi.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T10:51:42Z",
+      "category": "general"
+    },
+    {
+      "title": "Vetri spaccati, estintori svuotati e porte rotte, ennesimo raid alla scuola dell'Eur. La preside: \"Esploso un petardo\"",
+      "url": "https://www.romatoday.it/zone/eur/istituto-ruiz-vandali-petardo-cosa-e-successo.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T10:45:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Capodanno al Caffè Letterario con i The Soulgarden",
+      "url": "https://www.romatoday.it/eventi/capodanno-caffe-letterario-soulgarden-31-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T10:17:14Z",
+      "category": "general"
+    },
+    {
+      "title": "Giallo ad Anzio: cadavere trovato incastrato tra gli scogli",
+      "url": "https://www.romatoday.it/cronaca/cadavere-anzio-scogli-.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T10:00:09Z",
+      "category": "general"
+    },
+    {
+      "title": "Capodanno al Teatro Arcobaleno con \"Sinfollia di Donne\"",
+      "url": "https://www.romatoday.it/eventi/capodanno-teatro-arcobaleno-sinfollia-donne-31-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T09:55:28Z",
+      "category": "events"
+    },
+    {
+      "title": "Dai mosaici medievali alle bombe del ’43: San Lorenzo fuori le Mura",
+      "url": "https://www.romatoday.it/eventi/mosaici-medievali-bombe-43-san-lorenzo-fuori-le-mura-2-gennaio-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T09:48:06Z",
+      "category": "general"
+    },
+    {
+      "title": "Most dal Baltico al Mediterraneo",
+      "url": "https://www.romatoday.it/eventi/most-dal-baltico-mediterraneo-jan-incoronato.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T09:39:25Z",
+      "category": "general"
+    },
+    {
+      "title": "La Biblioteca delle Ombre: viaggio tra libri gotici, pagine miniate e fiabe vittoriane",
+      "url": "https://www.romatoday.it/eventi/biblioteca-ombre-casa-museo-wunderkammer-23-dicembre-2026-31-gennaio-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T09:26:16Z",
+      "category": "general"
+    },
+    {
+      "title": "Tangenziale est, Gualtieri firma l'ordinanza per la messa in sicurezza della frana che ha ristretto la strada",
+      "url": "https://www.romatoday.it/zone/romanord/cassia/lavori-crollo-tangenziale-est-ordinanza.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T09:23:00Z",
+      "category": "alerts"
+    },
+    {
+      "title": "“Arte per la cura – Nelle Dimore Storiche della Valle del Tevere”: mostra-asta benefica itinerante",
+      "url": "https://www.romatoday.it/eventi/arte-per-la-cura-dimore-storiche-valle-tevere-19-dicembre-6-gennaio-2027.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T09:20:01Z",
+      "category": "events"
+    },
+    {
+      "title": "Incidente sull'Appia: donna travolta e uccisa da automobilista",
+      "url": "https://www.romatoday.it/cronaca/incidente-stradale/morta-via-appia-frattocchie-oggi-23-dicembre-2026.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T08:51:36Z",
+      "category": "general"
+    },
+    {
+      "title": "Omicidio a Casal de Pazzi, ergastolo per il rampollo dei \"rom Ponte Mammolo\"",
+      "url": "https://www.romatoday.it/zone/tiburtino/ponte-mammolo/omicidio-roman-mihai-casal-de-pazzi-ergastolo.html",
+      "source": "RomaToday",
+      "published": "2026-12-23T08:50:19Z",
+      "category": "general"
+    },
+    {
+      "title": "DAL 28 DICEMBRE LINEA BUS 280 MODIFICATA",
+      "url": "https://www.atac.roma.it/tempo-reale/dal-28-dicembre-linea-bus-280-modificata",
+      "source": "ATAC",
+      "published": "2026-12-22T18:28:58Z",
       "category": "transport"
     },
     {
-      "title": "AS Roma tra flop estivi e paletti Uefa: per Gasp si prospetta un mercato invernale low cost",
-      "url": "https://www.romatoday.it/sport/calciomercato/roma-paletti-uefa-gennaio-low-cost.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T12:30:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Boom dei \"nasi da cocaina\" a Roma. Il medico: \"Aumentano le perforazioni da abuso, fino a 100 casi l'anno\"",
-      "url": "https://www.romatoday.it/attualita/nasi-cocaina-aumento-roma-cosa-sono.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T12:22:00Z",
+      "title": "RIAPERTO IL PARCHEGGIO DEL NODO DI SCAMBIO ARCO DI TRAVERTINO",
+      "url": "https://www.atac.roma.it/tempo-reale/riaperto-il-parcheggio-del-nodo-di-scambio-di-arco-di-travertino",
+      "source": "ATAC",
+      "published": "2026-12-22T17:40:24Z",
       "category": "transport"
-    },
-    {
-      "title": "Monte Mario, locale costretto a rimuovere gli addobbi: \"Così si rovina lo spirito del Natale\"",
-      "url": "https://www.romatoday.it/zone/montemario/monte-mario/locale-addobbi-natale-rimossi-esposto.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T12:19:00Z",
-      "category": "events"
-    },
-    {
-      "title": "Incidente a Fiumicino: perde il controllo dello scooter, morto 55enne",
-      "url": "https://www.romatoday.it/cronaca/incidente-stradale/morto-fiumicino-oggi-22-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T12:13:00Z",
-      "category": "transport"
-    },
-    {
-      "title": "Il \"caro\" Natale dei romani: la tredicesima è già sparita e 8 persone su 10 ridurranno le spese per le feste",
-      "url": "https://www.romatoday.it/economia/come-usano-la-tredicesima-i-romani-indagine-cgil.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T12:08:00Z",
-      "category": "events"
-    },
-    {
-      "title": "Dalla galassia anarchica ai cortei, il 2026 della polizia di Roma. Il questore: \"Tante sfide per il 2027\"",
-      "url": "https://www.romatoday.it/cronaca/questore-roma-bilancio-polizia-roma-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T12:07:16Z",
-      "category": "general"
-    },
-    {
-      "title": "Roma Swing Orchestra Christmas Show al Teatro Garbatella",
-      "url": "https://www.romatoday.it/eventi/roma-swing-orchestra-christmas-show-al-teatro-garbatella-23-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T11:39:07Z",
-      "category": "events"
-    },
-    {
-      "title": "La Sparanoia allo Spazio Diamante",
-      "url": "https://www.romatoday.it/eventi/sparanoia-spazio-diamante-29-dicembre-2026-3-gennaio-2027.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T11:26:17Z",
-      "category": "general"
-    },
-    {
-      "title": "Ostia, nuovo cambio in giunta: l'assessora Denise Lancia passa a Sinistra civica ecologista",
-      "url": "https://www.romatoday.it/politica/giunta-falconi-lancia-assessore-lancia-cambia-partito.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T11:17:12Z",
-      "category": "general"
-    },
-    {
-      "title": "Spari durante l'inseguimento, automobilista in fuga travolge un'altra vettura che prende fuoco",
-      "url": "https://www.romatoday.it/cronaca/spari-inseguimento-incidente-valle-martella.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T11:04:11Z",
-      "category": "general"
-    },
-    {
-      "title": "Riccardo Cocciante chiude il 2026 con un concerto di Capodanno alla Nuvola",
-      "url": "https://www.romatoday.it/eventi/cocciante-concerto-capodanno-nuvola-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T11:03:00Z",
-      "category": "events"
-    },
-    {
-      "title": "Musica classica nelle periferie di Roma con l'Accademia Filarmonica Europea",
-      "url": "https://www.romatoday.it/eventi/musica-classica-accademia-filarmonica-europea-27-29-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T10:59:45Z",
-      "category": "general"
-    },
-    {
-      "title": "Serrande abbassate e residenti in piazza, Centocelle si ribella alle bombe: \"Non vogliamo la zona rossa\"",
-      "url": "https://www.romatoday.it/politica/bombe-roma-protesta-centocelle.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T10:37:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Anna a Rock in Roma 2027",
-      "url": "https://www.romatoday.it/eventi/anna-rock-in-roma-18-luglio-2027.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T10:29:16Z",
-      "category": "general"
-    },
-    {
-      "title": "Concerto di Capodanno 2027 alla Nuvola con Gerardo Di Lella Grand Órchestra",
-      "url": "https://www.romatoday.it/eventi/concerto-capodanno-nuvola-1-gennaio-2027.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T10:12:06Z",
-      "category": "events"
-    },
-    {
-      "title": "Incidente sul Raccordo: scontro tra due auto che si ribaltano, un morto",
-      "url": "https://www.romatoday.it/cronaca/incidente-stradale/morto-raccordo-anulare-21-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T09:56:03Z",
-      "category": "general"
-    },
-    {
-      "title": "\"I migliori danni\" al Teatro Parioli Costanzo",
-      "url": "https://www.romatoday.it/eventi/i-migliori-danni-teatro-parioli-costanzo-29-dicembre-2026-3-gennaio-2027.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T09:52:45Z",
-      "category": "events"
-    },
-    {
-      "title": "Torrino Nord, la svolta dopo 11 anni di abbandono: assegnato il Casale di viale Città d'Europa",
-      "url": "https://www.romatoday.it/zone/eur/torrino/firmata-concessione-casale-citta-d-europa.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T09:42:23Z",
-      "category": "general"
-    },
-    {
-      "title": "Inter-Lazio: le probabili formazioni e dove vedere la partita di Supercoppa Italiana",
-      "url": "https://www.romatoday.it/sport/calcio/inter-lazio-dove-vedere-22-dicembre-2026-supercoppa-italiana.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T09:17:00Z",
-      "category": "general"
-    },
-    {
-      "title": "\"Remembering Whitney & Tina\": Harlem Gospel Choir all'Auditorium Parco della Musica",
-      "url": "https://www.romatoday.it/eventi/remembering-whitney-tina-harlem-gospel-choir-auditorium-25-dicembre-2026.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T09:10:36Z",
-      "category": "general"
-    },
-    {
-      "title": "Intelligenza artificiale, fin dove può spingersi la tecnologia e cosa deve restare umano?",
-      "url": "https://www.romatoday.it/speciale/ia-futuro-lavoro-democrazia-incontro-roma.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T09:00:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Droga a domicilio: madre e figlio in manette. Sequestrati due chili di cocaina",
-      "url": "https://www.romatoday.it/cronaca/arresti-madre-figlio-due-chili-cocaina-pietralata.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T08:59:00Z",
-      "category": "general"
     },
     {
       "title": "MedinAction: on-demand house call medical services",
@@ -176,13 +197,6 @@
       "source": "Romeing",
       "published": "2026-12-22T08:57:02Z",
       "category": "events"
-    },
-    {
-      "title": "Vandali a Villa Albani Torlonia: 23 opere danneggiate, al via i primi restauri",
-      "url": "https://www.romatoday.it/attualita/villa-albani-torlonia-vandali-restauro-opere.html",
-      "source": "RomaToday",
-      "published": "2026-12-22T08:35:46Z",
-      "category": "general"
     },
     {
       "title": "Illumina Colle Oppio: Free Ice Rink Opens by the Colosseum",
@@ -196,6 +210,6 @@
     "RomaToday": 25,
     "Wanted in Rome": "unavailable",
     "Romeing": 2,
-    "ATAC": 0
+    "ATAC": 2
   }
 }
